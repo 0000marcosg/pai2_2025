@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #121212;
+  overflow: hidden; 
+}
+
+.juego {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 95vh;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  width: 70vmin;
+  height: 70vmin;
+  gap: 10px;
+}
+
+.cuadro {
+  border-radius: 10px;
+  cursor: pointer;
+  opacity: 0.9;
+  transition: 0.2s;
+}
+
+#verde { background-color: #00c853; }
+#rojo { background-color: #d50000; }
+#azul { background-color: #2962ff; }
+#amarillo { background-color: #ffeb3b; }
+
+.cuadro.activo {
+  opacity: 1;
+  filter: brightness(1.6);
+}
+
+.cuadro:active {
+  transform: scale(0.95);
+  transition: transform 0.1s;
+}
+
+#playBtn {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 25px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#playBtn:hover {
+  background-color: #ffa733;
+  transform: scale(1.05);
+}
+
+#playBtn.oculto {
+  display: none;
+}

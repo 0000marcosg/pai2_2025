@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+#uno {
+  background-image: url('imagenes/escritorio.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  width: 90vw;
+  height: 90vh;
+  position: relative;
+  margin: 10px auto;
+}
+
+#dos {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  top: 14%;
+  left: 70%;
+  transform: translateX(-90%);
+  z-index: 20;
+  transition: left 0.3s ease, top 0.3s ease;
+}
+
+#tres {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background-image: url('imagenes/objeto1.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  transform: translateX(70px); 
+}
+
+#comida {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 50;
+}
+
+#comida > div {
+  width: 60px;
+  height: 60px;
+  cursor: pointer;
+  background: white;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+
+#comida img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#contador {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 18px;
+  font-weight: bold;
+  z-index: 100;
+  background: white;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+#caraGato {
+  position: absolute;
+  top: 20%;
+  left: 35%;
+  width: 30%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+#gato-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.gato-frame {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: none;
+}
+
+.gato-frame.active {
+  display: block;
+}
+
+
+#contenedorHambre {
+  width: 300px;
+  margin: 0 auto;          
+  position: absolute;
+  bottom: 20px;            
+  left: 0;
+  right: 0;
+  text-align: center;
+}
+
+#tituloHambre {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 2px 2px 4px #000;
+  margin-bottom: 5px;
+}
+
+#barraHambre {
+  width: 100%;
+  height: 25px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+#barraProgreso {
+  width: 0%;
+  height: 100%;
+  transition: width 0.3s linear;
+}
+
+#peine {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s ease-out;
+  z-index: 99999;
+}
+
+#peine img {
+  width: 1cm;
+  height: 1cm;
+  background: white;      
+  padding: 4px;          
+  border-radius: 6px;
+}
+
+.comida {
+  animation: vibrar 0.3s infinite alternate ease-in-out;
+}
+
+#pelota {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  background-image: url('imagenes/pelota.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  bottom: 80px;
+  right: 100px;
+  cursor: pointer;
+  z-index: 999;
+  animation: vibrar 0.4s infinite alternate ease-in-out;
+}
+
+
+@keyframes vibrar {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(3px); }
+}
+
+
+.comida.bloqueada {
+  opacity: 0.4;
+  pointer-events: none;
+  filter: grayscale(80%);
+}
+
+
+@media screen and (max-width: 768px) {
+  .menu a:not(:first-child) {display: none;}
+  .menu a.icon {
+    float: right;
+    display: block;
+  }
+  .menu {background-color: coral;}
+}
+
+@media screen and (max-width: 768px) {
+  .menu.responsive {position: relative;}
+  .menu.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+    position: fixed;
+    z-index: 1;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  #uno {
+    background-size: cover;
+    background-position: center;
+  }
+}

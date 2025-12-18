@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+body {
+    margin: 0;
+    background: #e8e1c9;
+    font-family: 'Space Grotesk', sans-serif;
+    overflow-y: auto;
+}
+
+/* LATERALES */
+#lateral-izquierdo,
+#lateral-derecho {
+    position: fixed;
+    top: 0;
+    width: 180px;
+    height: 100vh;
+    background-image: url("texturas/laterales.png");
+    background-repeat: repeat-y;
+    background-size: contain;
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+#lateral-izquierdo {
+    left: 0;
+}
+
+#lateral-derecho {
+    right: 0;
+    transform: scaleX(-1);
+}
+
+/* BANNERS */
+#top-banner {
+    width: 100%;
+    background-image: url("texturas/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    position: relative;
+    padding: 30px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    z-index: 100;
+}
+
+#bottom-banner {
+    width: 100%;
+    margin-top: 60px;
+    text-align: center;
+    overflow: hidden;
+}
+
+#bottom-banner img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    display: block;
+    transition: transform 0.6s ease;
+    z-index: 100;
+}
+
+#bottom-banner img:hover {
+    transform: scale(1.02);
+}
+
+/* Contador */
+#contador {
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  background: #c2b898;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  z-index: 300;
+}
+
+/* TEXTO */
+#contenido {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    line-height: 1.7;
+    font-size: 1.1rem;
+    z-index: 20;
+}
+
+/* SELECCION */
+h1::selection {
+  background: #889d7d;
+  color: #000000;
+}
+
+h2::selection, h3::selection {
+  background: #e8e1c9;
+  color: #000000;
+}
+
+p::selection {
+  background: #e8e1c9;
+  color: #000000;
+}
+
+
+/* MOSCAS Y MANCHAS */
+#moscas-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* MOSCA */
+.mosca {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    background-image: url("texturas/mosca1.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    pointer-events: auto;
+    cursor: pointer;
+    z-index: 150;
+    transform-origin: center center;
+}
+
+/* MANCHA */
+.mancha {
+    position: absolute;
+    border-radius: 8%;
+    mix-blend-mode: multiply;
+    opacity: 0.8;
+    pointer-events: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 140;
+    transition: opacity 0.2s ease-out;
+}
+
+/* EFECTO DE AGUA */
+#agua {
+    position: fixed;
+    bottom: -130%;
+    left: 0;
+    width: 100%;
+    height: 130%;
+    background-image: url('texturas/agua.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    opacity: 0.9;
+    z-index: 200;
+    pointer-events: none;
+    transition: bottom 2s ease-out;
+}
+
+@keyframes moverAgua {
+    0% { background-position: center top; }
+    100% { background-position: center 20px; }
+}
+
+#agua.activo {
+    bottom: 0;
+    animation: moverAgua 1s alternate infinite ease-in-out;
+}
+
+.letra {
+  display: inline-block;
+  transition: transform 0.6s ease-out;
+}
+
+/* CELU */
+@media (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+    
+    html, body {
+        max-width: 100%;
+    }
+
+    #lateral-izquierdo, #lateral-derecho {
+        display: none;
+        width: 0;
+        height: 0;
+        background: none;
+    }
+
+    #top-banner {
+        padding: 20px 0;
+        font-size: 1.4rem;
+    }
+
+    #contenido {
+        max-width: 95%;
+        font-size: 1rem;
+        margin: 40px auto;
+        padding: 0 10px;
+    }
+
+    #bottom-banner img {
+        max-width: 100%;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    p {
+        text-align: justify;
+    }
+}

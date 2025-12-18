@@ -1,0 +1,15 @@
+body, html {
+  margin: 10;
+  padding: 5;
+  background: black;
+  color: white;
+  font-family: "Inter", sans-serif;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  text-align: center;
+}

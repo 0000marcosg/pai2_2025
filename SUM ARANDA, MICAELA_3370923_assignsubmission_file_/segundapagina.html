@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">    
+        <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+        <link rel="stylesheet" href="estilos.css"> 
+        <title>Interacción</title>  
+    </head>
+    <body>
+        <div id="flex-container">
+
+            <div id="encabezadonivel">
+                <p id="nivelinfo">Nivel: 1</p>
+            </div>
+
+            <div id="game-container">
+
+            <div id="img-container">
+                <img id="fondo" src="imagenes/imagennivel1.jpg">
+
+                <div id="nivel-1" class="objetivo activo">
+                    <div id="biti1" class="bitioculto"></div>
+                </div>
+
+                <div id="nivel-2" class="objetivo oculto">
+                    <div id="biti2" class="bitioculto"></div>
+                    <div id="biti3" class="bitioculto"></div>
+                </div>
+
+                <div id="nivel-3" class="objetivo oculto">
+                    <div id="biti4" class="bitioculto"></div>
+                    <div id="biti5" class="bitioculto"></div>
+                    <div id="biti6" class="bitioculto"></div>
+                    <div id="biti7" class="bitioculto"></div>
+                </div>
+            </div>
+
+            <div id="popup-final" class="oculto">
+                <div id="popup-caja">
+                    <p>🎉 Felicidades, encontraste a todos 🎉</p>
+                    <button id="btn-reinicio" onclick="location.href='index.html'">Volver al inicio</button>
+                </div>
+            </div>
+
+        </div>
+
+
+        
+
+        </div>  
+        
+     <script src="sketch.js"></script>
+    </body>
+</html>

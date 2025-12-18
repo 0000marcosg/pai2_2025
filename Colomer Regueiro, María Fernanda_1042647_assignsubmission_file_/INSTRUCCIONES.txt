@@ -1,0 +1,55 @@
+========================================
+CÓMO ABRIR EL JUEGO
+========================================
+
+PROBLEMA:
+Si haces doble clic en index.html, no funcionan los sonidos.
+
+POR QUÉ:
+Los navegadores bloquean los sonidos cuando abres archivos directo del disco.
+
+SOLUCIÓN:
+Necesitas abrir el juego con un "servidor". Suena complicado pero es fácil.
+
+
+========================================
+FORMA MÁS FÁCIL (LA QUE YO USÉ)
+========================================
+
+1. Haz clic derecho sobre la CARPETA del juego
+2. Busca algo que diga "Abrir en Terminal" o "Abrir PowerShell aquí"
+3. Se abre una ventana negra (no te asustes)
+4. Escribe esto y presiona Enter:
+
+   python -m http.server 8000
+
+5. Deja esa ventana abierta
+6. Abre Chrome o Firefox
+7. Escribe en la barra de direcciones:
+
+   localhost:8000
+
+8. ¡Ya está! El juego debería funcionar con sonidos
+
+Para cerrar: Ve a la ventana negra y presiona Ctrl + C
+
+
+NOTA: Si te dice que "python no se reconoce", prueba con:
+python3 -m http.server 8000
+
+
+========================================
+SI USAS VISUAL STUDIO CODE
+========================================
+
+1. Abre VS Code
+2. Arrastra la carpeta del juego a VS Code
+3. Ve a "Extensiones" (el ícono de cuadrados en el lado izquierdo)
+4. Busca "Live Server"
+5. Instala la extensión de Ritwick Dey
+6. Haz clic derecho en index.html
+7. Selecciona "Open with Live Server"
+8. Se abrirá en tu navegador automáticamente
+
+
+¡ESO ES TODO! Suerte con el juego :)

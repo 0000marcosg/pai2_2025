@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div id="uno">
+    <div id="dos">
+      <div id="gato-container">
+        <img src="imagenes/gato1.png" class="gato-frame active" id="gato1">
+        <img src="imagenes/gato2.png" class="gato-frame" id="gato2">
+        <img src="imagenes/gato4.png" class="gato-frame" id="gato4">
+      </div>
+
+      <div id="tres"></div>
+    </div>
+
+    <div id="comida">
+      <div class="comida" id="atun"><img src="imagenes/atun.png"></div>
+      <div class="comida" id="pollito"><img src="imagenes/pollito.png"></div>
+      <div class="comida" id="brocoli"><img src="imagenes/brocoli.png"></div>
+      <div class="comida" id="huevito"><img src="imagenes/huevito.png"></div>
+      <div class="comida" id="limon"><img src="imagenes/limon.png"></div>
+    </div>
+
+    <div id="contador">Humanos 0 — Michi 0</div>
+
+    <img id="caraGato" src="imagenes/caraGato.png" alt="Gato feliz">
+    <div id="peine"><img src="imagenes/cepillo.png"></div>
+
+
+    <div id="contenedorHambre">
+    <div id="tituloHambre">MichiHambre</div>
+    <div id="barraHambre">
+        <div id="barraProgreso"></div>
+    </div>
+</div>
+
+  </div>
+
+  <div id="pelota"></div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    background: #0b3d91;
+    font-family: Arial;
+    overflow: hidden;
+}
+
+
+#pezkoisalta {
+    width: 100vw;
+    height: calc(100vw * 9 / 16); /* mantiene 16:9 */
+    max-height: 100vh;            /* no se pasa de la pantalla */
+    background: url("imagenes/Fondodelmar..jpg");
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+
+
+}
+
+#pez {
+    width: 110px;
+    height: 90px;
+    background: url("imagenes/koi.png");
+    background-size: cover;
+    position: absolute;
+    top: 200px;
+    left: 120px;
+}
+
+.alga {
+    width: 70px;
+    height:80px;
+    background: url("imagenes/Alga.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -150px;
+}
+
+.arriba {
+    top: 0;
+    height: 200px;
+    transform: rotate(180deg);
+
+}
+
+.abajo {
+    bottom: 0;
+    height: 200px;
+}
+
+/* =======================================
+   📱  CELULARES (pantallas chicas)
+   ======================================= */
+@media (max-width: 600px) {
+
+    #pezkoisalta {
+        width: 100vw;
+        height: 100vh; /* ocupa toda la pantalla */
+        background-size: cover;
+    }
+
+    #pez {
+        width: 90px;
+        height: 80px;
+        left: 60px;
+        top: 150px;
+        background-size: contain;
+    }
+
+    .alga {
+        width: 40px;
+        background-size: contain;
+    }
+
+}
+
+/* =======================================
+   📱➡📲  CELULARES GRANDES Y TABLETS
+   ======================================= */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    #pezkoisalta {
+        width: 100vw;
+        height: calc(100vw * 9 / 16);
+        background-size: cover;
+    }
+
+    #pez {
+        width: 120px;
+        height: 110px;
+        left: 90px;
+        top: 180px;
+        background-size: contain;
+    }
+
+    .alga {
+        width: 45px;
+        background-size: contain;
+    }
+
+}
+
+
+
+

@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: none; /* ESCONDE LA FLECHA DEL MOUSE */
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: #333;
+    touch-action: manipulation; 
+    user-select: none;
+}
+
+.container {
+    width: 100vw;
+    height: 100dvh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* --- ESTILOS DEL MARTILLO --- */
+#cursorMartillo {
+    position: fixed; 
+    width: 100px;   
+    height: auto;
+    z-index: 9999;   
+    pointer-events: none; 
+    
+    transform-origin: bottom right; 
+    transition: transform 0.1s; 
+}
+
+.martilloGolpea {
+    transform: rotate(-45deg);
+}
+
+/* --- ESTILOS DE LAS PAREDES --- */
+.pared {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#primeraPared {
+    background-image: url('img/pinicial.jpg');
+    z-index: 1;
+}
+
+/* Paredes nuevas cayendo */
+.dos {
+    transform: translateY(-100%);
+    transition: transform 0.3s ease-in; 
+    pointer-events: none;
+}
+
+.dosAparece {
+    transform: translateY(0);
+}
+
+/* Vibración */
+.paredVibra {
+    animation-name: vibrar;
+    animation-duration: 0.1s;
+    animation-iteration-count: 2;
+}
+
+@keyframes vibrar {
+    0% {transform: translateX(0);}
+    25% {transform: translateX(5px);}
+    50% {transform: translateX(-5px);}
+    75% {transform: translateX(5px);}
+    100% {transform: translateX(0);}
+}
+
+/* --- MEDIA QUERY PARA CELULARES --- */
+@media (max-width: 768px) {
+    
+    
+    body, html {
+        touch-action: manipulation; 
+        user-select: none; 
+        -webkit-user-select: none; 
+    }
+
+   
+    .container, .pared, .uno, .dos {
+        height: 100dvh; 
+        width: 100vw;
+    }
+
+   
+    .pared, .uno, .dos {
+    
+        background-size: cover; 
+        background-position: center;
+    }
+}

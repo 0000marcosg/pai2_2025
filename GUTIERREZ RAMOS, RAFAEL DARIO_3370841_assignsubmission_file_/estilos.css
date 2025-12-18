@@ -1,0 +1,53 @@
+*{ box-sizing:border-box; }
+html,body{ height:100%; margin:0; font-family: Arial, Helvetica, sans-serif; }
+body{ background:#3ea6ff; }
+
+/* Canvas fullscreen */
+canvas{ display:block; width:100vw !important; height:100dvh !important; }
+
+/* HUD arriba-derecha */
+.barra{
+  position:fixed; top:10px; right:10px;
+  display:flex; flex-direction:column; gap:6px;
+  align-items:flex-end; z-index:5;
+}
+
+.barra .item{
+  display:flex; align-items:center; gap:6px;
+  background: rgba(255,255,255,.55);
+  padding:6px 10px; border-radius:8px;
+}
+
+.icono{ width:18px; height:18px; }
+.oculto{ display:none; }
+
+/* Overlays */
+.overlay{
+  position:fixed; inset:0; display:grid; place-items:center;
+  background: rgba(255,255,255,.35);
+  opacity:0; pointer-events:none; transition:opacity .2s ease;
+  z-index:10;
+}
+.overlay.visible{ opacity:1; pointer-events:auto; }
+
+.caja{
+  background:#fff; border-radius:18px; padding:20px; width:min(90%, 420px);
+  box-shadow:0 10px 30px rgba(0,0,0,.15); text-align:center;
+}
+
+.titulo{ margin:0 0 12px; }
+
+.play{ width:120px; height:auto; cursor:pointer; display:block; margin:8px auto 12px; }
+
+
+.ultimo{ font-size:14px; margin-top:20px; }
+
+/* Cursor normal fuera del juego */
+body {
+    cursor: auto;
+}
+
+/* Cursor cuando el juego está activo */
+body.jugando {
+    cursor: url("imagenes/camara_cursor.png") 32 32, auto;
+}

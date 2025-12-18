@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+
+    <title>CARTOONPAI</title> 
+</head>
+<body>
+<div class="flex-container">
+    <div id="pantalla">
+        <video id="videoPlayer" autoplay loop height="100%" width="100%" ></video>
+        
+        <div id="interferenceOverlay" class="hidden-overlay">
+            <video id="interferenceVideo" loop height="100%" width="100%"></video>
+            <div id="contenedormano"></div>
+        </div>
+    </div>
+    
+    <div id="uno" data-video="NICKELODEON"> <!--asigna id a botones y le pone el video guardado en la variable!-->
+        <img src="recursos/img/nickelodeon_logo.png" alt="Nickelodeon Logo"> <!--logo en el boton!-->
+    </div>
+    <div id="dos" data-video="DISNEY">
+        <img src="recursos/img/disneychannel_logo.png" alt="Disney Channel Logo">
+    </div>
+    <div id="tres" data-video="CARTOONNETWORK">
+        <img src="recursos/img/cartoonnetwork_logo.PNG" alt="Cartoon Network Logo">
+    </div>
+    <div id="cuatro" data-video="DISCOVERYKIDS">
+        <img src="recursos/img/discoverykids_logo.png" alt="Discovery Kids Logo">
+    </div>
+
+</div> 
+
+<audio id="interferenceAudio" loop></audio>
+
+<script src="sketch.js"></script>
+</body>
+</html>

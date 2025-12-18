@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Unkempt:wght@700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Unkempt;
+    background-color: rgb(123, 255, 145);
+}
+
+h2 {
+    padding: 10px 20px;
+    position: absolute;
+    top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    user-select: none;
+}
+
+/*--Container--*/
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+}
+
+/*--Fondo pradera--*/
+
+.fondo-pradera {
+    background-image: url(fondos/fondo-pasto.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+/*--Fondo callejon--*/
+
+.fondo-callejon {
+    background-image: url(fondos/fondo-callejon.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/*--Boton para volver al inicio--*/
+
+.botonvolver {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: rgb(0, 105, 167);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Unkempt;
+    text-decoration: none;
+}
+
+.botonvolver:hover {
+    background: #388e3c;
+}
+
+/*--Iconos inicio--*/
+
+/*Pradera*/ 
+
+.pradera {
+    align-items: center;
+    background-image: url(animales/hormiga.PNG);
+    text-decoration: none;
+    justify-content: center;
+    width: 20vh;
+    height: 20vh;
+    background-size: cover;
+    animation: zumbar 0.4s infinite alternate ease-in-out;
+    cursor: pointer;
+}
+
+/*Callejon*/
+
+.callejon {
+    align-items: center;
+    background-image: url(animales/rata2.PNG);
+    text-decoration: none;
+    justify-content: center;
+    width: 20vh;
+    height: 20vh;
+    background-size: cover;
+    animation: zumbar 0.4s infinite alternate ease-in-out;
+    cursor: pointer;
+}
+
+/*--Animaciones iconos--*/
+
+@keyframes zumbar {
+    from { transform: translateX(-5px) rotate(-5deg); }
+    to {transform: translateX(5px) rotate(5deg); }
+}
+
+/*--Animales--*/
+
+.animal {
+    width: 20vh;
+    height: 20vh;
+    background-size: cover;
+    background-position: absolute;
+    opacity: 0;
+    transition: opacity 1.5s;
+    cursor: pointer;
+}
+
+/*--Imagenes de los animales PRADERA--*/
+
+#animal1 {background-image: url(animales/hormiga.PNG); }
+#animal2 {background-image: url(animales/arana.PNG); }
+#animal3 {background-image: url(animales/mosquito.PNG); }
+#animal4 {background-image: url(animales/abeja.PNG); }
+#animal5 {background-image: url(animales/mosca.PNG); }
+#animal6 {background-image: url(animales/rana2.png); }
+#animal7 {background-image: url(animales/rana.PNG); }
+#animal8 {background-image: url(animales/buho.PNG); }
+#animal9 {background-image: url(animales/carpincho.PNG); }
+#animal10 {background-image: url(animales/grillo.png); }
+
+/*--Imagenes de los animales CALLEJON--*/
+
+#animal11 {background-image: url(animales/gato1.PNG); }
+#animal12 {background-image: url(animales/gato2.PNG); }
+#animal13 {background-image: url(animales/gato3.PNG); }
+#animal14 {background-image: url(animales/gato4.PNG); }
+#animal15 {background-image: url(animales/gato5.PNG); }
+#animal16 {background-image: url(animales/rata1.PNG); }
+#animal17 {background-image: url(animales/rata2.PNG); }
+#animal18 {background-image: url(animales/rata3.PNG); }
+#animal19 {background-image: url(animales/rata4.PNG); }
+#animal20 {background-image: url(animales/perro.PNG); }
+
+/*--Hover para los animales--*/
+
+.animal:hover {
+    opacity: 1;
+}
+
+/*--Container botones--*/
+
+.button-container {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+/*Boton para reiniciar posiciones de animales*/
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background: rgb(0, 105, 167);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Unkempt;
+}
+
+/*--Cronometro--*/
+
+#crono {
+    position: absolute;
+    font-size: 16px;
+    color: white;
+    padding: 10px 20px;
+    left: 20px;
+    user-select: none;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+button:hover {
+    background: #388e3c;
+}
+
+/*--Responsive--*/
+
+@media (max-width: 768px) {
+    
+    h2 {
+        font-size: 3vh;
+        top: 5px;
+    }
+    
+    .noche {
+        width: 18vh;
+        height: 18vh;
+    }
+
+    button {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .botonvolver {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    .animal {
+        width: 11vh;
+        height: 11vh;
+    }
+
+    #crono {
+        position: absolute;
+        bottom: 50px;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    
+}
+

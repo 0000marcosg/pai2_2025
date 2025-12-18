@@ -1,0 +1,129 @@
+html, body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    position: relative;
+}
+
+/* Fondo y piso */
+#fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 0;
+}
+
+#piso {
+    position: absolute;
+    top: 83%;
+    left: 0;
+    width: 100%;
+    height: 17%;
+    background-image: url('img/piso.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 1;
+}
+
+#skater {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background-image: url('img/skater.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    transform-origin: center center;
+    z-index: 5;
+}
+
+/* UI y puntaje */
+#ui {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 10;
+}
+
+#score-container {
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+#instructions {
+    background: rgba(0,0,0,0.5);
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 12px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    text-align: left;
+}
+
+#instructions div { margin: 4px 0; }
+
+#movement-indicator { font-size: 50px; margin-top: 4px; }
+
+/* Texto flotante */
+#float-text {
+    position: absolute;
+    font-weight: bold;
+    pointer-events: none;
+    opacity: 0;
+    color: rgb(103, 219, 103);
+    font-size: 70px;
+    text-shadow: 10px 10px 10px black;
+    transition: transform 0.7s linear ease-in-out;
+    z-index: 10;
+}
+
+/* Botones móviles */
+#jump-btn, #move-btn {
+    position: fixed;
+    bottom: 20px;
+    width: 100px;
+    height: 100px;
+    background-color: rgba(0,0,0,0.7);
+    border-radius: 50%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 50px;
+    z-index: 20;
+    cursor: pointer;
+    user-select: none;
+}
+
+#jump-btn { right: 20px; }
+#move-btn { left: 20px; }
+
+@media (max-width: 1024px) {
+    #jump-btn, #move-btn { display: flex !important; }
+    #mobile-instructions { display: block; }
+    #click-instruction { display: none; }
+    #instructions { display: none; }
+    #movement-indicator { font-size: 50px; }
+}
+
+@media (min-width: 600px) {
+    #jump-btn { display: none; }
+    #mobile-instructions { display: none; }
+    #ctrl-instruction, #click-instruction { display: block; }
+}

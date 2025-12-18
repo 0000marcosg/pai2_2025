@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=VT323&display=swap');
+
+body {
+  margin: 0;
+  background-image: url(img/fondo.png);
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+#flor {
+  width: 300px;
+  height: 300px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+#centro {
+  width: 100px;
+  height: 100px;
+  background: #ffd83b;
+  border-radius: 50%;
+}
+
+.petalo {
+  width: 90px;
+  height: 90px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+}
+
+.mensaje {
+  position: absolute;
+  font-family: 'Roboto Mono';
+  font-size: 24px;
+  font-weight: bold;
+  color: #927474;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.mostrar {
+  opacity: 1;
+}
+
+.animacion {
+  animation-name: desaparece;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+}
+
+
+@media (max-width: 100px) {
+
+  #flor {
+    width: 180px;
+    height: 180px;
+  }
+
+  #centro {
+    width: 60px;
+    height: 60px;
+  }
+
+  .petalo {
+    width: 60px;
+    height: 60px;
+    border-radius: 60% 60% 60% 60%;
+  }
+
+  .mensaje {
+    font-size: 18px;
+  }
+}

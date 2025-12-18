@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+* {box-sizing: border-box;}
+
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    transition: background-image 0.8s ease;
+}
+
+.flex-container {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+}
+
+.globo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.contador {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    width: 200px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-family: 'Orbitron', sans-serif;
+    border: 6px solid #1a1a1a;      
+    border-radius: 15px;              
+    box-shadow: 0 0 10px black;
+}
+
+.globo img{
+    transition: width 0.5s ease, height 0.5s ease;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    cursor: pointer;
+}
+
+.mensaje {
+    position: absolute;
+    padding: 0;
+    margin: 0;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    transition: opacity 3s ease-out;
+    text-align: center;
+    font-size: 90px;
+    color: white;
+    font-family: 'Bebas Neue', cursive;
+    user-select: none;
+}
+
+.mensaje.desaparecer {
+    opacity: 0;
+}
+
+.flash {
+    position: fixed;
+    top:0; left:0;
+    width:100vw; height:100vh;
+    background:white;
+    opacity:0;
+    animation: destello 0.4s ease;
+    pointer-events:none;
+}
+
+.latir {
+    animation: latido 0.6s infinite;
+}
+
+.temblar {
+    animation: vibrar 0.1s infinite;
+}
+
+.moverHorizontal {
+    animation: moverX 2s infinite ease-in-out;
+}
+
+.moverDiagonal {
+    animation: moverXY 1s infinite ease-in-out;
+}
+
+/* ANIMACIONES */
+
+@keyframes destello {
+    0% { opacity:0 }
+    20% { opacity:4 }
+    100% { opacity:0 }
+}
+
+@keyframes latido {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes vibrar {
+    0% { transform: translate(0,0); }
+    50% { transform: translate(2px,-2px); }
+    100% { transform: translate(-1px,1px); }
+}
+
+@keyframes moverX {
+    0% { transform: translateX(-120px); }
+    50% { transform: translateX(120px); }
+    100% { transform: translateX(-120px); }
+}
+
+@keyframes moverXY {
+    0% { transform: translate(-120px, -80px); }
+    50% { transform: translate(120px, 80px); }
+    100% { transform: translate(-120px, -80px); }
+}
+
+/* COMBINACIÓN DE ANIMACIONES: movimiento + temblar */
+
+/* Globo nivel 1: movimiento horizontal + vibración */
+.moverHorizontal.temblar {
+    animation: moverX 2s infinite ease-in-out, vibrar 0.1s infinite;
+}
+
+/* Globo nivel 2: movimiento diagonal + vibración */
+.moverDiagonal.temblar {
+    animation: moverXY 1s infinite ease-in-out, vibrar 0.1s infinite;
+}
+
+/* LAYOUT PANTALLAS PARA MÓVILES ///////////////////*/
+
+@media screen and (max-width: 768px) {
+
+    .contador {
+        top: 30px;
+        right: 30px;
+        width: 100px;
+        height: 50px;
+        font-size: 30px;
+    }
+
+    .mensaje {
+        font-size: 50px;
+    }
+
+    .globo {
+        top: 48%;  
+        left: 50%;
+        transform: translate(-50%, -40%);
+    }
+
+    .globo img {
+        max-width: 1000px;
+        max-height: 1000px;
+    }
+}

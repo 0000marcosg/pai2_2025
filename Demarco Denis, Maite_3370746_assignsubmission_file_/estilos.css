@@ -1,0 +1,104 @@
+/* Paleta: #F27EDF #2EA629 #F2E530 #F29F05 #F23005 #0F468C */
+
+:root{
+  --rosa: #F27EDF;
+  --verde: #2EA629;
+  --amarillo: #F2E530;
+  --naranja: #F29F05;
+  --rojo: #F23005;
+  --azul: #0F468C;
+
+  --fondo: linear-gradient(135deg, var(--rosa), var(--amarillo));
+  --panel: rgba(255,255,255,0.9);
+  --texto: #0F468C;
+  --borde: #0F468C;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url(imagenes/compu.fondo.juntos_Mesa\ de\ trabajo\ 1.png),no-repeat center center fixed;
+  background-size: cover;
+  background-position: 40% center;
+}
+
+
+.flex-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  margin-top: 100px; /* 👈 agrega espacio arriba */
+}
+
+
+
+#juego {
+  width: 520px;       /* antes 420px → más ancho */
+  height: 320px;      /* antes 420px → más bajo, queda rectangular */
+  background: rgb(0, 0, 0);
+  border: 6px solid rgb(0, 0, 0);   /* antes var(--borde) → ahora blanco */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* el canvas de p5 se ajusta automáticamente al contenedor */
+#juego canvas {
+  display: block;
+}
+
+/* puntaje y ayuda */
+#puntaje {
+  margin: 0;
+  font-size: 18px;
+  color: var(--texto);
+}
+
+
+
+/* botones */
+#botones {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 2px solid var(--borde);
+  background: linear-gradient(180deg, white, rgba(255,255,255,0.95));
+  color: var(--azul);
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+
+/* responsivo */
+@media (max-width: 480px) {
+  #juego { width: 92vw; height: 92vw; }
+  #titulo { font-size: 28px; }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>  
+
+    <title>Bienvenido al estanque!</title>
+</head>
+<body>
+
+    <div id="container" class="flex-container">
+    <h1 id="titulo">¿Qué hay en el estanque de FADU?</h1>
+        <img id="stm" src="img/stm.png" alt="" class="stm">
+    <img id="coquita" src="img/coquita.png" alt="" class="coquita">
+    <h3 class="estiloCoca" id="mouse"></h3>
+    <h3 id="estiloCoca" id="mouse">Contador de coquitas</h3>
+        <img id="pez" src="img/pez.png" alt="" class="pez">
+        <img id="compu" src="img/compu.png" alt="" class="compu">
+        <img id="tote" src="img/tote.png" draggable="true" alt="" class="tote">
+       <div class="contenedor-cana">
+    <div class="imagen-cana"></div>
+</div>
+
+<script src="sketch.js">
+    
+        function myFunction() {
+            let x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+   
+    </script>
+
+</body>
+</html>

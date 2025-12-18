@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&display=swap');
+
+body {
+    margin: 0;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.colorFondo {
+    background-color: rgb(0, 0, 0);
+}
+
+.colorTitulo {
+    color: #8c97d7;
+    text-align: center;
+    margin: 0;
+}
+
+.estiloLetra{
+    font-family: Libertinus Math, sans-serif;
+    
+}
+
+.subt{
+    color: #70a4d8;
+    text-align: center;
+    margin: 0 0 5px 0;
+}
+
+.cielo {
+    width: 1000px;
+    height: 650px;
+    background-color: #0a0a0f;
+    border-radius: 10px;
+    padding: 0;
+    margin: 5px auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.flex-container {
+    width: 100%;
+    text-align: center;
+}
+
+.botonReinicio {
+    background-color: #8c97d7;
+    color: #0a0a0f;
+    border: none;
+    padding: 10px 20px;
+    font-family: Libertinus Math, sans-serif;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: background-color 0.3s;
+}
+
+.botonReinicio:hover {
+    background-color: #70a4d8;
+}
+
+/* Adaptación para dispositivos móviles */
+@media (max-width: 1050px) {
+    body {
+        padding: 5px;
+    }
+
+    .colorTitulo h1 {
+        font-size: 1.5rem;
+        margin: 5px 0;
+    }
+
+    .subt {
+        font-size: 0.9rem;
+        margin: 5px 0;
+    }
+
+    .cielo {
+        width: 95vw;
+        height: 60vh;
+        max-width: 100%;
+    }
+
+    .botonReinicio {
+        padding: 8px 15px;
+        font-size: 14px;
+        margin: 5px 3px;
+    }
+}
+
+@media (max-width: 600px) {
+    .colorTitulo h1 {
+        font-size: 1.2rem;
+    }
+
+    .subt {
+        font-size: 0.8rem;
+    }
+
+    .botonReinicio {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}

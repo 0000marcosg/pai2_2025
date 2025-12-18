@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+    <title>Pradera</title>
+</head>
+<body>
+
+    <div class="container fondo-pradera">
+         <h2 id="contador">Animales encontrados: 0</h2>
+        <!--animals-->
+        <div class="animal" id="animal1"></div>
+        <div class="animal" id="animal2"></div>
+        <div class="animal" id="animal3"></div>
+        <div class="animal" id="animal4"></div>
+        <div class="animal" id="animal5"></div>
+        <div class="animal" id="animal6"></div>
+        <div class="animal" id="animal7"></div>
+        <div class="animal" id="animal8"></div>
+        <div class="animal" id="animal9"></div>
+        <div class="animal" id="animal10"></div>
+
+
+      
+
+        <!--Container de los botones-->
+        <div class="button-container">
+            <div id="crono">Tiempo: 0 s</div>
+            
+            <!--Boton para volver al inicio-->
+            <a href="index.html" class="botonvolver">Volver al inicio</a>
+             <!--Boton para reiniciar-->
+            <button onclick="moverAnimales()">Buscar otra vez</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

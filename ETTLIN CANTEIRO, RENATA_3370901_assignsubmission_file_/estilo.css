@@ -1,0 +1,548 @@
+@import url('https://fonts.googleapis.com/css2?family=Spicy+Rice&display=swap');
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(imagenes/fondo.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    flex-wrap: wrap;
+}
+
+#contador {
+    width: fit-content;
+    padding: 10px;
+    height: relative;
+    background-color: #20adf4;
+    align-self: center;
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    font-family: 'Spicy Rice';
+    line-height: 50px;
+    border-radius: 100px;
+    position: absolute;
+    top: 0
+}
+
+.inicio {
+    width: fit-content;
+    padding: 10px;
+    height: relative;
+    align-self: center;
+    background-color: #00471b;
+    font-size: 200%;
+    font-family: 'Spicy Rice';
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    border-radius: 45%;
+    position: absolute;
+    bottom: 5%;
+}
+
+.inicio:hover {
+    cursor: pointer;
+}
+ 
+/*
+miren con atencion al mono y al tucan
+los siguientes bloques de codigo son los que le dan vida (o se la quitan) al mono
+*/
+
+.monono {
+    width: 100px;
+    height: 100px;
+    background-image: url(imagenes/monoo.png);
+    position: relative;
+    bottom: 30%;
+    right: 10%;
+    animation-name: pium;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    background-repeat: no-repeat;
+}
+@keyframes pium {
+    0%{transform: rotate(0);}
+    25%{transform: rotate(90deg);}
+    50%{transform: rotate(180deg);}
+    75%{transform: rotate(270deg);}
+    100%{transform: rotate(360deg);}
+}
+
+.monono:hover {
+    cursor: grab;
+}
+
+#diemonkeydie {
+    width: 500px;
+    height: 500px;
+    background-image: url(imagenes/morir.png);
+    border-top-right-radius: 45%;
+    border-top-left-radius: 45%;
+}
+
+#ohno {
+    width: 50px;
+    height: 50px;
+    background-color: #a50404;
+    border-radius: 20px;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    font-family: 'Spicy Rice';
+    position: absolute;
+    bottom: 10%;
+    left: 20%;
+}
+
+#porfavor {
+    width: 50px;
+    height: 50px;
+    background-color: #a50404;
+    border-radius: 20px;
+    line-height: 50px;
+    color: white;
+    text-align: center;
+    font-family: 'Spicy Rice';
+    position: fixed;
+    bottom: 10%;
+    right: 20%;
+}
+
+#ohno:hover , #porfavor:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#refresco {
+    width: relative;
+    height: relative;
+    background-color: #00471b;
+    border-radius: 20px;
+    line-height: 50px;
+    color: white;
+    text-align: center;
+    font-family: 'Spicy Rice';
+    position: absolute;
+    bottom: 20%;
+    right: 45%;
+}
+
+/*
+las flores y su funcion 
+*/
+
+.cosas1 {
+    height: 100px;
+    width: 100px;
+    background-image: url(imagenes/azul.png);
+    position: absolute;
+    top: 50%;
+    left: 25%;
+}
+.cosas1:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.cosas2 {
+    height: 100px;
+    width: 100px;
+    background-image: url(imagenes/roja.png);
+    position: absolute;
+    top: 50%;
+    right: 25%;
+}
+.cosas2:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.cosas3 {
+    height: 100px;
+    width: 100px;
+    background-image: url(imagenes/violeta.png);
+    position: absolute;
+    bottom: 20%;
+    left: 25%;
+}
+.cosas3:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.cosas4 {
+    height: 100px;
+    width: 100px;
+    background-image: url(imagenes/amarilla.png);   
+    position: absolute;
+    bottom: 20%;
+    right: 25%;
+}
+.cosas4:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+/*
+la parte bonita de la flor azul
+*/
+
+.abeja {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/abeja.jpeg);
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    border-radius: 10px;
+}
+.abeja:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.farol {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/farol.jpeg);
+    position: absolute;
+    top: 20%;
+    right: 20%;
+    border-radius: 10px;
+}
+.farol:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.luna {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/luna.jpeg);
+    position: absolute;
+    bottom: 20%;
+    left: 20%;
+    border-radius: 10px;
+}
+.luna:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.barco {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/barco.jpeg);
+    position: absolute;
+    bottom: 20%;
+    right: 20%;
+    border-radius: 10px;
+}
+.barco:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.pregunta {
+    width: max-content;
+    height: max-content;
+    padding: 10px;
+    background-color: #2b6105;
+    color: white;
+    text-align: center;
+    font-family: 'Spicy Rice';
+    font-size: 200%;
+    line-height: 50px;
+    border-radius: 20px;
+    position: fixed;
+}
+
+.opcion1 {
+    width: 50px;
+    height: 50px;
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    font-family: 'Spicy Rice';
+    line-height: 50px;
+    border-radius: 20px;
+    position: fixed;
+    bottom: 30%;
+    right: 20%;
+}
+.opcion2 {
+    width: 50px;
+    height: 50px;
+    background-color: #4caf50;
+    color: white;
+    text-align: center;
+    font-family: 'Spicy Rice';
+    line-height: 50px;
+    border-radius: 20px;
+    position: fixed;
+    bottom: 30%;
+    left: 20%;
+
+}
+.opcion1:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.opcion2:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+/*
+parece que no hay mucho pero realmente molesta...
+*/
+
+.rojo {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(177, 3, 3);
+    color: white;
+    line-height: 300px;
+    text-align: center;
+    font-size: 50px;
+    font-family: 'Spicy Rice';
+    align-self: center;
+    position: absolute;
+    border-radius: 50%;
+}
+.rojo:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+/*
+Yey animalitos (todos y cada uno diseñados entre Martin y Nahiara)
+*/
+
+#leon {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/leon.png);
+    position: absolute;
+    top: 30%;
+    right: 17%;
+}
+#leon:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#tucan {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/tucan.png);
+    position: absolute;
+    top: 40%;
+    left: 30%;
+}
+#tucan:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#cebra {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/zebra.png);
+    position: absolute;
+    top: 20%;
+    left: 15%;
+}
+#cebra:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#mosquito {
+    width: 100px;
+    height: 100px;
+    background-image: url(imagenes/Mosquito.png);
+    align-self: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    bottom: 25%;
+    right: 25%;
+}
+#mosquito:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#sangre {
+    width: 50px;
+    height: 50px;
+    background-image: url(imagenes/Sangre.png);
+    position: absolute;
+    bottom: 25%;
+    right: 25%;
+}
+
+#aguila {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/aguila.png);
+    position: absolute;
+    top: 10%;
+    right: 10%;
+}
+#aguila:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#serpiente {
+    width: 200px;
+    height: 200px;
+    background-image: url(imagenes/serpiente.png);
+    position: absolute;
+    bottom: 20%;
+    left: 20%;
+}
+#serpiente:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+/*
+no hay mucho que agregar acá, más que dusfruten la pasivoagresividad
+*/
+
+.yabasta {
+    width: max-content;
+    height: max-content;
+    background-color: #0aaa67;
+    border-radius: 50%;
+    font-family: 'Spicy Rice';
+    font-size: 200%;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+}
+.yabasta:hover {
+    cursor: pointer;
+}
+
+.opcion3 {
+    width: absolute;
+    height: absolute;
+    padding: 10px;
+    background-color: #04a504;
+    color: white;
+    font-family: 'Spicy Rice';
+    font-size: 30px;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 30%;
+    left: 20%;
+}
+.opcion3:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.opcion4 {
+    width: absolute;
+    height: absolute;
+    padding: 10px;
+    background-color: #04a504;
+    color: white;
+    font-family: 'Spicy Rice';
+    text-align: center;
+    font-size: 30px;
+    line-height: 50px;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 30%;
+    right: 20%;
+}
+.opcion4:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.ocultar {
+    display: none;
+}
+
+/*mediaaaa*/
+
+@media only screen and (max-width: 768px){
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-wrap: wrap;
+        background: static;
+    }
+
+    .abeja {
+    width: 100px;
+    height: 100px;
+    background-image: url(imagenes/abejamedia.jpeg);
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    border-radius: 10px;
+    }
+    .abeja:hover {
+        cursor: pointer;
+        transform: scale(1.1);
+    }   
+
+    .farol {
+    width: 100px;
+    height: 100px;
+    background-image: url(imagenes/farolmmedia.jpeg);
+    position: absolute;
+    top: 20%;
+    right: 20%;
+    border-radius: 10px;
+    }
+    .farol:hover {
+        cursor: pointer;
+        transform: scale(1.1);
+    }
+
+    .luna {
+        width: 100px;
+        height: 100px;
+        background-image: url(imagenes/lunamedia.jpeg);
+        position: absolute;
+        bottom: 20%;
+        left: 20%;
+        border-radius: 10px;
+    }
+    .luna:hover {
+        cursor: pointer;
+        transform: scale(1.1);
+    }
+
+    .barco {
+        width: 100px;
+        height: 100px;
+        background-image: url(imagenes/barcomedia.jpeg);
+        position: absolute;
+        bottom: 20%;
+        right: 20%;
+        border-radius: 10px;
+    }
+    .barco:hover {
+        cursor: pointer;
+        transform: scale(1.1);
+    }
+}

@@ -1,0 +1,334 @@
+/* === ESTILOS GENERALES === */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f5f5f7;
+    color: #1c1c1e;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    position: relative;
+    transition: background-color 0.8s ease;
+}
+
+header {
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+header h1 {
+    font-family: "Orbitron", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: #000;
+}
+
+.menu-categorias {
+    margin-bottom: 1.5rem;
+}
+
+.menu-categorias ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.menu-categorias button {
+    background-color: #e5e5ea;
+    border: none;
+    border-radius: 25px;
+    padding: 0.6rem 1.4rem;
+    font-size: 0.95rem;
+    color: #000;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.menu-categorias button:hover {
+    background-color: #d1d1d6;
+}
+
+.menu-categorias button.active {
+    background-color: #595959;
+    color: #fff;
+    box-shadow: 0 4px 12px rgba(44, 44, 44, 0.3);
+}
+
+.touchpad {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 300px;
+    max-width: 90vw;
+    margin: 0 auto;
+}
+
+.boton-sonido {
+    background-color: #fff;
+    border-radius: 20px;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    color: #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+    user-select: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.boton-sonido:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.boton-sonido:active {
+    transform: scale(0.97);
+    background-color: #f0f0f0;
+}
+
+.boton-sonido:focus {
+    outline: 3px solid rgba(0,122,255,0.14);
+    outline-offset: 2px;
+}
+
+/* Botón activo - MISMO COLOR PARA TODAS LAS CATEGORÍAS */
+.boton-sonido.activo {
+    background: linear-gradient(180deg, #8b8b8b 0%, #595959 100%);
+    color: #fff;
+    box-shadow: 0 8px 20px #34353640;
+    transform: translateY(-2px) scale(0.995);
+}
+
+.categoria {
+    text-align: center;
+    transition: opacity 0.3s ease;
+}
+
+.categoria h2 {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #3a3a3c;
+    margin-bottom: 1rem;
+}
+
+footer {
+    margin-top: auto;
+    padding: 1rem;
+    font-size: 0.85rem;
+    color: #8e8e93;
+}
+
+/* ========================================
+   ANIMACIONES DE FONDO BASE
+   ======================================== */
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+}
+
+/*CATEGORÍA 1 - CIUDAD (GRIS + AZUL + NARANJA)*/
+
+body[data-categoria="ciudad"].nivel-3::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 950px 750px at 30% 40%, rgba(107, 114, 128, 0.25) 0%, transparent 50%),
+        radial-gradient(ellipse 850px 700px at 70% 60%, rgba(156, 163, 175, 0.22) 0%, transparent 50%);
+    animation: onda-ciudad-1 7s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+body[data-categoria="ciudad"].nivel-6::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1000px 850px at 25% 30%, rgba(59, 130, 246, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse 900px 800px at 75% 70%, rgba(96, 165, 250, 0.25) 0%, transparent 50%),
+        radial-gradient(ellipse 750px 650px at 50% 50%, rgba(147, 197, 253, 0.22) 0%, transparent 50%);
+    animation: onda-ciudad-2 5s ease-in-out infinite;
+    filter: blur(38px);
+}
+
+body[data-categoria="ciudad"].nivel-9::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1100px 950px at 20% 25%, rgba(59, 130, 246, 0.3) 0%, transparent 50%),
+        radial-gradient(ellipse 1050px 900px at 80% 75%, rgba(249, 115, 22, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse 950px 800px at 50% 50%, rgba(107, 114, 128, 0.26) 0%, transparent 50%),
+        radial-gradient(ellipse 800px 700px at 15% 80%, rgba(251, 146, 60, 0.24) 0%, transparent 50%);
+    animation: onda-ciudad-3 3.5s ease-in-out infinite;
+    filter: blur(35px);
+}
+
+body[data-categoria="ciudad"].nivel-3 {
+    background-color: #f9fafb;
+}
+
+body[data-categoria="ciudad"].nivel-6 {
+    background-color: #eff6ff;
+}
+
+body[data-categoria="ciudad"].nivel-9 {
+    background-color: #fff7ed;
+}
+
+@keyframes onda-ciudad-1 {
+    0%, 100% { transform: scale(1) translateY(0) translateX(0); }
+    50% { transform: scale(1.12) translateY(-25px) translateX(15px); }
+}
+
+@keyframes onda-ciudad-2 {
+    0%, 100% { transform: scale(1) rotate(0deg) translateX(0); }
+    33% { transform: scale(1.1) rotate(3deg) translateX(-20px); }
+    66% { transform: scale(1.18) rotate(-3deg) translateX(20px); }
+}
+
+@keyframes onda-ciudad-3 {
+    0%, 100% { transform: scale(1) rotate(0deg) translateY(0); }
+    25% { transform: scale(1.15) rotate(4deg) translateY(-20px); }
+    50% { transform: scale(1.22) rotate(0deg) translateY(-35px); }
+    75% { transform: scale(1.15) rotate(-4deg) translateY(-20px); }
+}
+
+/* ========================================
+   CATEGORÍA 2 - NATURALEZA (VERDE + MARRÓN)
+   ======================================== */
+body[data-categoria="naturaleza"].nivel-3::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 950px 750px at 35% 35%, rgba(34, 197, 94, 0.26) 0%, transparent 50%),
+        radial-gradient(ellipse 850px 700px at 65% 65%, rgba(74, 222, 128, 0.23) 0%, transparent 50%);
+    animation: onda-naturaleza-1 8s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+body[data-categoria="naturaleza"].nivel-6::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1000px 850px at 30% 25%, rgba(34, 197, 94, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse 900px 800px at 70% 75%, rgba(120, 53, 15, 0.26) 0%, transparent 50%),
+        radial-gradient(ellipse 750px 650px at 50% 50%, rgba(16, 185, 129, 0.24) 0%, transparent 50%);
+    animation: onda-naturaleza-2 6s ease-in-out infinite;
+    filter: blur(38px);
+}
+
+body[data-categoria="naturaleza"].nivel-9::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1100px 950px at 20% 20%, rgba(5, 150, 105, 0.32) 0%, transparent 50%),
+        radial-gradient(ellipse 1050px 900px at 80% 80%, rgba(120, 53, 15, 0.3) 0%, transparent 50%),
+        radial-gradient(ellipse 950px 800px at 50% 50%, rgba(34, 197, 94, 0.28) 0%, transparent 50%),
+        radial-gradient(ellipse 800px 700px at 15% 85%, rgba(161, 98, 7, 0.26) 0%, transparent 50%);
+    animation: onda-naturaleza-3 4s ease-in-out infinite;
+    filter: blur(35px);
+}
+
+body[data-categoria="naturaleza"].nivel-3 {
+    background-color: #f0fdf4;
+}
+
+body[data-categoria="naturaleza"].nivel-6 {
+    background-color: #fef3c7;
+}
+
+body[data-categoria="naturaleza"].nivel-9 {
+    background-color: #ecfccb;
+}
+
+@keyframes onda-naturaleza-1 {
+    0%, 100% { transform: scale(1) translateY(0) translateX(0); }
+    50% { transform: scale(1.14) translateY(-30px) translateX(-18px); }
+}
+
+@keyframes onda-naturaleza-2 {
+    0%, 100% { transform: scale(1) rotate(0deg) translateY(0); }
+    33% { transform: scale(1.12) rotate(-4deg) translateY(-25px); }
+    66% { transform: scale(1.2) rotate(4deg) translateY(-35px); }
+}
+
+@keyframes onda-naturaleza-3 {
+    0%, 100% { transform: scale(1) rotate(0deg); }
+    25% { transform: scale(1.18) rotate(5deg) translateY(-25px) translateX(20px); }
+    50% { transform: scale(1.25) rotate(0deg) translateY(-40px); }
+    75% { transform: scale(1.18) rotate(-5deg) translateY(-25px) translateX(-20px); }
+}
+
+/* ========================================
+   CATEGORÍA 3 - MAR (TURQUESA + AZUL + AZUL MARINO)
+   ======================================== */
+body[data-categoria="mar"].nivel-3::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 950px 750px at 30% 40%, rgba(20, 184, 166, 0.27) 0%, transparent 50%),
+        radial-gradient(ellipse 850px 700px at 70% 60%, rgba(94, 234, 212, 0.24) 0%, transparent 50%);
+    animation: onda-mar-1 9s ease-in-out infinite;
+    filter: blur(40px);
+}
+
+body[data-categoria="mar"].nivel-6::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1000px 850px at 25% 30%, rgba(14, 165, 233, 0.29) 0%, transparent 50%),
+        radial-gradient(ellipse 900px 800px at 75% 70%, rgba(59, 130, 246, 0.26) 0%, transparent 50%),
+        radial-gradient(ellipse 750px 650px at 50% 50%, rgba(125, 211, 252, 0.24) 0%, transparent 50%);
+    animation: onda-mar-2 6.5s ease-in-out infinite;
+    filter: blur(38px);
+}
+
+body[data-categoria="mar"].nivel-9::before {
+    opacity: 1;
+    background: 
+        radial-gradient(ellipse 1100px 950px at 20% 25%, rgba(3, 105, 161, 0.35) 0%, transparent 50%),
+        radial-gradient(ellipse 1050px 900px at 80% 75%, rgba(12, 74, 110, 0.32) 0%, transparent 50%),
+        radial-gradient(ellipse 950px 800px at 50% 50%, rgba(14, 165, 233, 0.3) 0%, transparent 50%),
+        radial-gradient(ellipse 800px 700px at 15% 80%, rgba(7, 89, 133, 0.28) 0%, transparent 50%);
+    animation: onda-mar-3 4.5s ease-in-out infinite;
+    filter: blur(35px);
+}
+
+body[data-categoria="mar"].nivel-3 {
+    background-color: #f0fdfa;
+}
+
+body[data-categoria="mar"].nivel-6 {
+    background-color: #eff6ff;
+}
+
+body[data-categoria="mar"].nivel-9 {
+    background-color: #e0f2fe;
+}
+
+@keyframes onda-mar-1 {
+    0%, 100% { transform: scale(1) translateY(0) translateX(0); }
+    50% { transform: scale(1.13) translateY(-28px) translateX(20px); }
+}
+
+@keyframes onda-mar-2 {
+    0%, 100% { transform: scale(1) rotate(0deg) translateY(0); }
+    33% { transform: scale(1.11) rotate(4deg) translateY(-30px); }
+    66% { transform: scale(1.19) rotate(-4deg) translateY(-40px); }
+}
+
+@keyframes onda-mar-3 {
+    0%, 100% { transform: scale(1) rotate(0deg) translateX(0); }
+    25% { transform: scale(1.16) rotate(5deg) translateY(-30px) translateX(-25px); }
+    50% { transform: scale(1.24) rotate(0deg) translateY(-45px); }
+    75% { transform: scale(1.16) rotate(-5deg) translateY(-30px) translateX(25px); }
+}

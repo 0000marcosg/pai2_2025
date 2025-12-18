@@ -1,0 +1,498 @@
+@import url('https://fonts.googleapis.com/css2?family=Handjet:wght@100..900&display=swap');
+
+body {
+  background-image: url('img/background.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 100vh;
+  margin: 0;
+}
+
+body main canvas {
+  display: none;
+}
+
+.index {
+  height: 100vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: column;
+}
+
+heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Handjet', sans-serif;
+  font-weight: normal;
+  color: #f0fe08;
+  margin: 0;
+  text-shadow: 10px 15px 5px rgba(223, 58, 229, 0.6);
+}
+
+h1 {
+  font-size: 150px;
+}
+
+h3 {
+  font-size: 75px;
+}
+
+h4 {
+  margin-left: 30px;
+  font-size: 40px;
+}
+
+.profes {
+  display: flex;
+  justify-content: space-evenly;
+  width: 100%;
+}
+
+.profes img {
+  width: 150px;
+  animation: muvoe-arriba 1s steps(2) infinite alternate;
+}
+
+/* Impares: suben primero */
+.profes img:nth-child(odd) {
+  animation-name: muevo-arriba;
+}
+
+/* Pares: bajan primero */
+.profes img:nth-child(even) {
+  animation-name: muevo-abajo;
+}
+
+@keyframes muevo-arriba {
+  0%,
+  40% {
+    transform: translateY(0);
+  }
+  50%,
+  90% {
+    transform: translateY(20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes muevo-abajo {
+  0%,
+  40% {
+    transform: translateY(20px);
+  }
+  50%,
+  90% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(20px);
+  }
+}
+
+.juego-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.linea-horizontal {
+  position: fixed;
+  width: 100%;
+  height: 0;
+  border-top: 1px dashed #f0fe08;
+  z-index: 0;
+}
+
+.linea-vertical {
+  position: fixed;
+  height: 100%;
+  width: 0;
+  border-left: 1px dashed #f0fe08;
+  z-index: 0;
+}
+
+.compu {
+  width: 82px;
+  animation: shake 250ms linear infinite;
+  z-index: 1;
+}
+
+.index a,
+.aprobado a,
+.reprobado a {
+  text-decoration: none;
+  font-family: 'Handjet', sans-serif;
+  color: #f0fe08;
+  background-color: transparent;
+  border: 5px solid #f0fe08;
+  border-radius: 50px;
+  width: 265px;
+  text-align: center;
+  font-size: 70px;
+  transition: 200ms ease-in-out;
+}
+
+.index a:hover,
+.aprobado a:hover,
+.reprobado a:hover {
+  background-color: #f0fe08;
+  color: #eb87ff;
+  transition: 200ms ease-in-out;
+  cursor: pointer;
+}
+
+.circulo {
+  position: relative;
+  border: solid 5px #eb87ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 100px 30px rgba(107, 93, 255, 0.75);
+}
+
+.circulo-1 {
+  width: 200px;
+  height: 200px;
+}
+
+.circulo-2 {
+  width: 330px;
+  height: 330px;
+}
+
+.circulo-3 {
+  width: 460px;
+  height: 460px;
+}
+
+.circulo-4 {
+  width: 590px;
+  height: 590px;
+}
+
+.circulo-5 {
+  width: 720px;
+  height: 720px;
+}
+
+.profe {
+  position: absolute;
+  width: 100px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.profe-1 {
+  transform-origin: -100px center;
+  animation: orbitar1 6s linear infinite;
+}
+
+.profe-2 {
+  transform-origin: -165px center;
+  animation: orbitar2 8s linear infinite;
+}
+
+.profe-3 {
+  transform-origin: -230px center;
+  animation: orbitar3 6s linear infinite;
+}
+
+.profe-4 {
+  transform-origin: -295px center;
+  animation: orbitar4 12s linear infinite;
+}
+
+.profe-5 {
+  transform-origin: -360px center;
+  animation: orbitar5 10s linear infinite;
+}
+
+.pausar {
+  animation-play-state: paused;
+}
+
+@keyframes orbitar1 {
+  from {
+    transform: rotate(0deg) translateX(100px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(100px) rotate(-360deg);
+  }
+}
+
+@keyframes orbitar2 {
+  from {
+    transform: rotate(360deg) translateX(165px) rotate(-360deg);
+  }
+  to {
+    transform: rotate(0deg) translateX(165px) rotate(-0deg);
+  }
+}
+
+@keyframes orbitar3 {
+  from {
+    transform: rotate(360deg) translateX(230px) rotate(-360deg);
+  }
+  to {
+    transform: rotate(0deg) translateX(230px) rotate(0deg);
+  }
+}
+
+@keyframes orbitar4 {
+  from {
+    transform: rotate(360deg) translateX(295px) rotate(-360deg);
+  }
+  to {
+    transform: rotate(0deg) translateX(295px) rotate(0deg);
+  }
+}
+
+@keyframes orbitar5 {
+  from {
+    transform: rotate(0deg) translateX(360px) rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg) translateX(360px) rotate(-360deg);
+  }
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(5px, 5px);
+  }
+  40% {
+    transform: translate(-5px, 5px);
+  }
+  60% {
+    transform: translate(5px, -5px);
+  }
+  80% {
+    transform: translate(5px, -5px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.alineado {
+  background: linear-gradient(135deg, #ff00c8, #ffe600);
+  mix-blend-mode: screen;
+  background-size: 200% 200%;
+  border-radius: 50%;
+}
+
+#volumen {
+  width: 20px;
+  font-size: 32px;
+  cursor: pointer;
+  color: #f0fe08;
+  z-index: 999;
+  margin-left: auto;
+}
+
+.aprobado,
+.reprobado {
+  position: relative;
+  width: 70vw;
+  height: 60vh;
+  margin: 10vh auto;
+  text-align: center;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-flow: column;
+  display: none;
+  background-color: #eb87ff;
+}
+
+.reprobado {
+  background-color: red;
+}
+
+.aprobado h1,
+.reprobado h1 {
+  font-weight: 900;
+  font-size: 200px;
+}
+
+.aprobado.mostrar,
+.reprobado.mostrar {
+  display: flex;
+}
+
+#timer {
+  margin-left: auto;
+  color: white;
+  position: fixed;
+  right: 2%;
+}
+
+#timer.peligro {
+  color: red;
+}
+
+@media (max-width: 768px) {
+  body {
+    background-size: cover;
+    background-attachment: scroll;
+  }
+
+  heading {
+    padding: 5px 4%;
+    gap: 0px;
+    display: flex;
+    align-items: center;
+  }
+
+  .juego heading h3 {
+    font-size: 10vw;
+    line-height: 1;
+    margin: 0;
+    text-align: left;
+  }
+
+  .juego heading h4 {
+    font-size: 4.5vw;
+    margin-left: 1vw;
+  }
+
+  #volumen {
+    font-size: 7vw;
+  }
+
+  h1 {
+    font-size: 18vw;
+  }
+
+  h3 {
+    font-size: 12vw;
+  }
+
+  h4 {
+    font-size: 6vw;
+    margin-left: 10px;
+  }
+
+  .index a {
+    width: 60vw;
+    font-size: 12vw;
+    border-width: 3px;
+  }
+
+  .profes img {
+    width: 20vw;
+  }
+
+  .juego-container {
+    scale: 1;
+  }
+
+  .circulo-5 { width: 90vw; height: 90vw; }
+  .circulo-4 { width: 70vw; height: 70vw; }
+  .circulo-3 { width: 55vw; height: 55vw; }
+  .circulo-2 { width: 40vw; height: 40vw; }
+  .circulo-1 { width: 28vw; height: 28vw; }
+
+  .profe {
+    width: 15vw;
+  }
+
+  .profe-1 { transform-origin: -14vw center; }
+  .profe-2 { transform-origin: -20vw center; }
+  .profe-3 { transform-origin: -27.5vw center; }
+  .profe-4 { transform-origin: -35vw center; }
+  .profe-5 { transform-origin: -45vw center; }
+
+  @keyframes orbitar1-mobile {
+    from { transform: rotate(0deg) translateX(14vw) rotate(0deg); }
+    to   { transform: rotate(360deg) translateX(14vw) rotate(-360deg); }
+  }
+
+  @keyframes orbitar2-mobile {
+    from { transform: rotate(360deg) translateX(20vw) rotate(-360deg); }
+    to   { transform: rotate(0deg) translateX(20vw) rotate(0deg); }
+  }
+
+  @keyframes orbitar3-mobile {
+    from { transform: rotate(360deg) translateX(27.5vw) rotate(-360deg); }
+    to   { transform: rotate(0deg) translateX(27.5vw) rotate(0deg); }
+  }
+
+  @keyframes orbitar4-mobile {
+    from { transform: rotate(360deg) translateX(35vw) rotate(-360deg); }
+    to   { transform: rotate(0deg) translateX(35vw) rotate(0deg); }
+  }
+
+  @keyframes orbitar5-mobile {
+    from { transform: rotate(0deg) translateX(45vw) rotate(0deg); }
+    to   { transform: rotate(360deg) translateX(45vw) rotate(-360deg); }
+  }
+
+  .profe-1 { animation-name: orbitar1-mobile !important; }
+  .profe-2 { animation-name: orbitar2-mobile !important; }
+  .profe-3 { animation-name: orbitar3-mobile !important; }
+  .profe-4 { animation-name: orbitar4-mobile !important; }
+  .profe-5 { animation-name: orbitar5-mobile !important; }
+
+  .compu {
+    width: 12vw;
+  }
+
+  .linea-horizontal,
+  .linea-vertical {
+    border-width: 1px;
+  }
+
+  #timer {
+    font-size: 5vw;
+    right: 4%;
+    top: 10vw;
+  }
+
+  .aprobado,
+  .reprobado {
+    width: 90vw;
+    height: auto;
+    margin-top: 15vh;
+    padding: 4vh 0;
+  }
+
+  .aprobado h1,
+  .reprobado h1 {
+    font-size: 14vw;
+    margin: 0 0 3vh 0;
+  }
+
+  .aprobado a,
+  .repborado a {
+    width: 25vw;
+    font-size: 6vw;
+    padding: 1.5vh 0;
+    border-width: 3px;
+    border-radius: 40px;
+  }
+}
+

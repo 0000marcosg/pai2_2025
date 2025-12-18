@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #fdf7ef;
+  font-family: "Sour Gummy", sans-serif;
+   display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.start-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(255, 255, 255, 0.95);
+  z-index: 1000;
+}
+
+#start-button {
+  font-family: "Sour Gummy", sans-serif;
+  font-size: 28px;
+  padding: 18px 40px;
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#start-button:hover {
+  transform: scale(1.05);
+}

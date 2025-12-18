@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap');
+
+
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(#88c3e0, #ffffff);
+  font-family: 'Bowlby One', cursive;
+}
+
+/* título */
+.titulo {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 60px;
+  color: rgba(235, 16, 16, 0.788);
+  text-shadow: 0 2px 5px rgba(211, 18, 18, 0.579);
+  z-index: 10;
+  pointer-events: none;
+}
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+}

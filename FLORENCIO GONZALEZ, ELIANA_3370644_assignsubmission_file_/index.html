@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <title>SLOTS</title>
+</head>
+<body>
+  <div id="flex-container" class="flex-container">
+  <div class="slot-container">
+    <div id="maquina" class="maquina">
+    <div id="icono" class="icono">
+    <img src="items/icono.png" alt="Icono" class="icono-imagen">
+    <div class="icono-texto">SLOTS</div></div>
+      <div id="estilo" class="estilo"></div>
+        <span id="textoWin"></span>
+      <div id="marco" class="marco">
+        <div class="hueco"><div class="item"></div></div>
+        <div class="hueco"><div class="item"></div></div>
+        <div class="hueco"><div class="item"></div></div>
+      </div>
+      <div id="contador" class="contador">000</div>
+       <div id="racha" class="racha">Racha: 0</div> 
+      <div id="boton" class="boton">
+    <span class="texto-boton">ESTILO</span></div>
+      </div>
+    </div>
+    <div id="palanca" class="palanca">
+      <div class="bola"></div></div>
+  </div>
+</div>
+<script src="sketch.js"></script>
+</body>
+</html>
+
+

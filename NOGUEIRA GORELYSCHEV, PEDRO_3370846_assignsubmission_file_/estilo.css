@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+
+.estiloTitulo{
+    color: #36454F;
+}
+
+.colorFondo{
+    background-color: burlywood;
+}
+
+.estiloLetra{
+    font-family: "Momo Trust Display", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+.cuadradoCurvo {
+    width: 80%;
+    max-width: 800px;
+    height: 60vh;
+    max-height: 700px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 30px;
+    margin: 20px auto;
+    margin-top: -80px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linea-circulos {
+    display: flex;
+    gap: 30px;
+}
+
+.fila-circulos {
+    margin-bottom: 20px;
+}
+
+.circulo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #f5f5f5;
+    border: 3px solid #999;
+    box-shadow: 
+        0 4px 8px rgba(0, 0, 0, 0.2),
+        inset 0 2px 4px rgba(255, 255, 255, 0.8),
+        inset 0 -2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin: 0 25px;
+}
+
+.marcador {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+
+.marcador-maximo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .cuadradoCurvo {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+    flex-direction: column;
+  }
+
+  .linea-circulos,
+  .fila-circulos {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .circulo {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    margin: 10px;
+  }
+
+  h1 {
+    font-size: 1.2em;
+    padding: 0 10px;
+  }
+
+  .marcador, .marcador-maximo {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .circulo {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+
+  .cuadradoCurvo {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 1em;
+  }
+}

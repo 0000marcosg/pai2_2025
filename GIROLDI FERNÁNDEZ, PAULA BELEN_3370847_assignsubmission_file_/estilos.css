@@ -1,0 +1,78 @@
+body {
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    cursor: none;
+    font-family: "Henny Penny", cursive;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.estiloTitulo {
+    text-align: center;
+    width: 100%;
+    font-size: 60px;
+    color: rgb(5, 38, 100);
+    margin: 0;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.flex-container {
+    position: relative;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    color: rgb(5, 38, 100);
+}
+
+#puntuacion {
+    color: rgb(5, 38, 100);
+    ;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+
+#pez,
+.pez-extra {
+    width: 230px;
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    user-select: none;
+    pointer-events: auto;
+}
+
+#pez:hover,
+.pez-extra:hover {
+    transform: scale(1.15);
+}
+
+
+#mouse {
+    position: absolute;
+    width: 230px;
+    pointer-events: none;
+}
+
+@media (max-width: 768px) {
+    .estiloTitulo {
+        font-size: 48px;
+    }
+
+    #puntuacion {
+        font-size: 28px;
+    }
+
+    #pez,
+    .pez-extra {
+        width: 190px;
+    }
+
+    #mouse {
+        width: 200px;
+    }
+}

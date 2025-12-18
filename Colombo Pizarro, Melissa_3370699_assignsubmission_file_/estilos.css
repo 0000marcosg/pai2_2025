@@ -1,0 +1,40 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; 
+  background-color: #ffffff;
+  cursor: none; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#esponja {
+  position: absolute;
+  width: 180px;
+  opacity: 0.95;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  animation: latido 1.4s ease-in-out infinite;
+  pointer-events: none; 
+  z-index: 10;
+}
+
+body.juego-iniciado #esponja {
+  display: none;
+}
+
+@keyframes latido {
+  0%   { transform: translate(-50%, -50%) scale(1); }
+  30%  { transform: translate(-50%, -50%) scale(1.12); }
+  50%  { transform: translate(-50%, -50%) scale(1); }
+  70%  { transform: translate(-50%, -50%) scale(1.08); }
+  100% { transform: translate(-50%, -50%) scale(1); }
+}

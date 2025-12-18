@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow: hidden;
+    height: 100%;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    width: 100vw;
+    height: 100vh;
+    background-image: url('img/fondo.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.container div:not(.final):not(.carteles) {
+
+    position: absolute;
+    cursor: grab;
+}
+
+.tortuga {
+    width: 120px;
+    height: 90px;
+    background-image: url('img/tortuga.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.pez {
+    width: 90px;
+    height: 120px;
+    background-image: url('img/pez.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.final {
+    background-size: cover;
+    background-position: center;
+    height: 443px;
+    width: 248px;
+    margin-top: 20vh;
+    margin-left: 42vw;
+    position: absolute;
+
+    /*animaciones*/
+    animation-name: trasladar;
+    animation-duration: 20s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+.estampilla1 {
+    background-image: url('img/estampilla1.png');
+}
+
+.estampilla2 {
+    background-image: url('img/estampilla2.png');
+}
+
+.estampilla3 {
+    background-image: url('img/estampilla3.png');
+}
+
+@keyframes trasladar {
+    0% {
+        transform: translateX(0px);
+    }
+
+    25% {
+        transform: translateX(50px);
+    }
+
+    75% {
+        transform: translateX(-50px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.carteles {
+    height: 170px;
+    width: 170px;
+}
+
+.cartel1 {
+    justify-self: left;
+    align-self: end;
+    background-image: url('img/carteltortuga.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.cartel2 {
+    justify-self: right;
+    align-self: end;
+    background-image: url('img/cartelpez.png');
+    background-size: cover;
+    background-position: center;
+}

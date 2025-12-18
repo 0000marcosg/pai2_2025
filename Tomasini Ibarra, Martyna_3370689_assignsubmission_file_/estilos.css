@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  background-color: whitesmoke;
+  overflow: hidden;
+}
+
+.mosquito {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  margin: 20px;
+  background-image:url(img/mosquito3.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
+}
+
+/* Para que se desvanezca la sangre */
+@keyframes desvanecer {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Sangre cuando muere */
+.sangre {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  background-image:url(img/sangre2.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  animation: desvanecer 2s forwards;
+}
+
+/*Animación de vibración*/
+@keyframes vibrar {
+  0% { transform: translate(0px, 0px); }
+  50% { transform: translate(3px, -3px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+.vibrar {
+  animation: vibrar 0.2s infinite;
+}

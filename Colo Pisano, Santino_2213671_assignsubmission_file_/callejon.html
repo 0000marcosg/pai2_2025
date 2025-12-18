@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+    <title>Callejon</title>
+</head>
+<body>
+
+    <div class="container fondo-callejon">
+        <h2 id="contador">Animales encontrados: 0</h2>
+        <!--Animales-->
+        <div class="animal" id="animal11"></div>
+        <div class="animal" id="animal12"></div>
+        <div class="animal" id="animal13"></div>
+        <div class="animal" id="animal14"></div>
+        <div class="animal" id="animal15"></div>
+        <div class="animal" id="animal16"></div>
+        <div class="animal" id="animal17"></div>
+        <div class="animal" id="animal18"></div>
+        <div class="animal" id="animal19"></div>
+        <div class="animal" id="animal20"></div>
+    
+
+        <!--Container de los botones-->
+        <div class="button-container">
+            <div id="crono">Tiempo: 0 s</div>
+
+            <!--Boton para volver al inicio-->
+            <a href="index.html" class="botonvolver">Volver al inicio</a>
+            <!--Boton para reiniciar-->
+            <button onclick="moverAnimales()">Buscar otra vez</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

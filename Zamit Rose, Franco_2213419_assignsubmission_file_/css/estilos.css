@@ -1,0 +1,532 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#escena {
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../img/FONDO FINAL.png");
+    background-size: 100% 100%; 
+    background-position: top left; 
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+#middle-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    width: auto;
+    gap: 25vw;
+    margin-right: 5vw;
+    position: relative; 
+}
+
+#gaucho-container {
+    position: absolute;       
+    left: -5vw;
+    bottom: 15vh;
+    width: 10vw;
+    height: 45vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    z-index: 1500; 
+    transition: left 0.2s ease, bottom 0.2s ease, width 0.2s ease;
+    margin-left: -30vw;
+}
+
+#gaucho {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+}
+
+#gaucho:hover {
+    transform: scale(1.05);
+}
+
+#door-group {
+    display: flex;
+    flex-direction: row;  
+    align-items: center;
+    gap: 1vw;
+}
+
+#switch {
+    position: absolute;   
+    right: 16vw;
+    bottom: 54vh;
+    width: 3vw;
+    height: auto;
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.25s ease;
+}
+
+#switch:hover {
+    transform: scale(1.1);
+}
+
+#puerta {
+    width: 15vw;
+    height: auto;
+    transition: transform 0.25s ease;
+    margin-bottom: 225px;
+    z-index: 2000;
+}
+
+#puerta:hover {
+    transform: scale(1.05);
+}
+
+#guitarra-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    width: 6vw;
+    height: auto;
+    margin-left: -25vw;
+}
+
+#guitarra {
+    width: 100%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin-left: -50vw;
+    margin-bottom: 180px;
+    transform: rotate(10deg)
+}
+
+#guitarra:hover {
+    transform: scale(1.1);
+}
+
+#guitarra.tocar {
+    animation: guitarraMovimiento 3s ease-out forwards;
+}
+
+#ojos {
+    position: absolute;
+    width: 2vw;
+    margin-right: 918px;
+    margin-bottom: 520px;
+    display: none;
+    z-index: 1000;
+}
+
+  #cuadro-container {
+      position: absolute;       
+      top: 15%;                 
+      left: 11%;                
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      z-index: 50000;
+  }
+
+  #cuadro {
+      width: 9vw;
+      height: auto;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+  }
+
+#cuadro:hover {
+    transform: scale(1.05);
+}
+
+#cuadro.tilt {
+    transform: rotate(5deg);
+}
+
+#cuadro.tambalear {
+    animation: mareoCuadro 3s ease-out forwards;
+}
+
+#ventana-container {
+    position: absolute;
+    top: -17vh;
+    right: 18vw;
+
+
+    width: auto;
+    height: auto;
+    top: 5vh;
+    right: 42vw;
+
+    z-index: 1500;
+    overflow: visible; 
+}
+
+#ventana {
+    width: 10vw;     
+    height: auto;
+
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#ventana:hover {
+    transform: scale(1.05);
+}
+
+#ventana.animar {
+    animation: ventanaAbrirCerrar 1.4s ease-out forwards;
+}
+
+/* KEYFRAMES */
+@keyframes mareoCuadro {
+    0% { transform: rotate(0deg); }
+    10% { transform: rotate(6deg); }
+    20% { transform: rotate(-6deg); }
+    30% { transform: rotate(5deg); }
+    40% { transform: rotate(-5deg); }
+    55% { transform: rotate(3.5deg); }
+    70% { transform: rotate(-3.5deg); }
+    85% { transform: rotate(2deg); }
+    100% { transform: rotate(0deg); }
+}
+
+@keyframes guitarraMovimiento {
+    0% { transform: rotate(10deg); }
+    10% { transform: rotate(18deg); }
+    20% { transform: rotate(-18deg); }
+    30% { transform: rotate(16deg); }
+    40% { transform: rotate(-16deg); }
+    55% { transform: rotate(14deg); }
+    70% { transform: rotate(-14deg); }
+    85% { transform: rotate(12deg); }
+    100% { transform: rotate(10deg); }
+}
+
+@keyframes ventanaAbrirCerrar {
+    0% { content: url("../img/Recurso ventana 1 MEJORADO FINAL.png"); }
+    33% { content: url("../img/Recurso ventana 2 MEJORADO FINAL.png"); }
+    66% { content: url("../img/Recurso ventana 3 MEJORADO FINAL.png"); }
+    100% { content: url("../img/Recurso ventana 1 MEJORADO FINAL.png"); }
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1920px) {
+  #gaucho-container {
+      position: absolute;       /* absoluto respecto a #escena */
+      left: -5vw;
+      bottom: 15vh;
+      width: 10vw;
+      height: 45vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      z-index: 1500; 
+      transition: left 0.2s ease, bottom 0.2s ease, width 0.2s ease;
+      margin-left: -30vw;
+  }
+
+  #gaucho {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+          /* background-color: rgba(255,0,0,0.3); */
+  }
+
+  #door-group {
+      display: flex;
+      flex-direction: row; 
+      align-items: center;
+      gap: 1vw;
+  }
+
+  #switch {
+      position: absolute;   
+      right: 16vw;
+      bottom: 54vh;
+      width: 3vw;
+      height: auto;
+      cursor: pointer;
+      z-index: 1000;
+      transition: transform 0.25s ease;
+  }
+
+  #puerta {
+      width: 15vw;
+      height: auto;
+      transition: transform 0.25s ease;
+      margin-bottom: 225px;
+      z-index: 2000;
+  }
+
+  #guitarra-container {
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-end;
+      width: 6vw;
+      height: auto;
+      margin-left: -5vw;
+  }
+
+  #guitarra {
+      width: 100%;
+      height: auto;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      margin-left: -50vw;
+      margin-bottom: 180px;
+      transform: rotate(10deg)
+  }
+
+  #ojos {
+      position: absolute;
+      width: 2vw;
+      margin-right: 918px;
+      margin-bottom: 520px;
+      display: none;
+      z-index: 1000;
+  }
+
+  #cuadro-container {
+      position: absolute;       
+      top: 15%;                 
+      left: 11%;                
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      z-index: 50000;
+  }
+
+  #cuadro {
+      width: 9vw;
+      height: auto;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+  }
+
+    #ventana-container {
+        position: absolute;
+
+        width: auto;
+        height: auto;
+        top: 10.7vh;
+        right: 42vw;
+
+        z-index: 1500;
+        overflow: visible; 
+    }
+
+    #ventana {
+        width: 15vw;     
+        height: auto;
+
+        cursor: pointer;
+        transition: transform 0.2s ease;
+    }
+  /*#ventana-container {
+      position: absolute;
+      top: -17vh;
+      right: 18vw;
+      width: 100vw;
+      height: 30vw;
+      overflow: hidden;
+      z-index: 1;
+  }
+
+  #ventana {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      position: absolute;
+      top: 0;
+      left: 0;
+      margin-top: 100px;
+      cursor: pointer;
+      transform: scale(1.5);
+     /* transform-origin: center; 
+/*  }*/
+
+}
+
+@media (max-width: 1600px) {
+    #gaucho-container { 
+      bottom: 13vh; 
+      width: 12vw; 
+    }
+    #switch { 
+      bottom: 50vh; 
+      right: 18vw; 
+      width: 3.5vw; 
+    }
+    #puerta { 
+      width: 17vw; 
+      margin-bottom: 205px; 
+    }
+    #guitarra { 
+      margin-bottom: 160px; 
+      width: 7vw; 
+    }
+    #cuadro-container { 
+      top: 17%; 
+      left: 24%; 
+    }
+    #ventana-container { 
+      top: 14vh; 
+      right: 26vw; 
+      width: 32vw; 
+    }
+}
+
+@media (max-width: 1200px) {
+
+    #gaucho-container { 
+        bottom: 12vh;
+        width: 14vw;
+    }
+
+    #switch { 
+        bottom: 54vh;
+        right: 20vw;
+        width: 4vw;
+    }
+
+    #puerta { 
+        width: 19vw;
+        margin-bottom: 205px;
+    }
+
+    #guitarra { 
+        margin-bottom: 150px;
+        width: 8vw;
+    }
+
+    #cuadro-container { 
+        top: 18%;
+        left: 22%;
+    }
+
+    #ventana-container { 
+        top: 15vh;
+        right: 23vw;
+        width: 35vw;
+    }
+}
+
+@media (max-width: 1024px) {
+
+    #gaucho-container { 
+        bottom: 10vh;
+        width: 16vw;
+    }
+
+    #switch { 
+        bottom: 55vh;
+        right: 22vw;
+        width: 4vw;
+    }
+
+    #puerta { 
+        width: 22vw;
+        margin-bottom: 205px;
+    }
+
+    #guitarra { 
+        margin-bottom: 140px;
+        width: 9vw;
+    }
+
+    #cuadro-container { 
+        top: 20%;
+        left: 20%;
+    }
+
+    #ventana-container { 
+        top: 18vh;
+        right: 22vw;
+        width: 38vw;
+    }
+}
+/*PARA CELULALRESS*/
+
+@media (max-width: 768px) {
+
+    #gaucho-container { 
+        bottom: 12vh;
+        width: 16vw;
+    }
+
+    #switch { 
+        bottom: 50vh;
+        right: 22vw;
+        width: 4vw;
+    }
+
+    #puerta { 
+        width: 22vw;
+        margin-bottom: 205px;
+    }
+
+    #guitarra { 
+        margin-bottom: 170px;
+        width: 10vw;
+    }
+
+    #cuadro-container { 
+        top: 30%;
+        left: 25%;
+    }
+
+    #ventana-container { 
+        top: 28vh;
+        right: 42vw;
+        width: 16vw;
+    }
+}
+
+@media (max-width: 480px) {
+
+    #gaucho-container { 
+        bottom: 6vh;
+        width: 12vw;
+        left: -5vw;
+    }
+
+    #switch { 
+        bottom: 36vh;
+        right: 16vw;
+        width: 4vw;
+    }
+
+    #puerta { 
+        width: 16vw;
+        margin-bottom: 205px;
+    }
+
+    #guitarra { 
+        margin-bottom: 180px;
+        width: 9vw;
+    }
+
+    #cuadro-container { 
+        top: 50%;
+        left: 30%;
+    }
+
+    #ventana-container { 
+        top: 49vh;
+        right: 15vw;
+        width: min(55vw, 200px);
+    }
+}
+

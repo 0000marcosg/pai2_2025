@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Tesoros Ocultos</title>
+</head>
+<body>
+    <div class="contenedor-fondo">
+        <img src="imagenes/cueva.jpg" alt="Cueva" class="imagen-fondo">
+        <div class="superposicion"></div>
+    </div>
+
+    <div class="contenedor-juego" id="contenedorJuego">
+        <div class="info-ui oculto" id="uiInfo">
+            <span>Tesoros: <span id="puntos">0</span> / <span id="meta">20</span></span>
+            <span class="separador">|</span>
+            <span>Tiempo: <span id="tiempo">25</span>s</span>
+        </div>
+
+        <div class="contenedor-tesoros" id="contenedorTesoros"></div>
+
+        <div class="contenedor-efectos" id="contenedorEfectos"></div>
+
+        <div class="contador-regresivo oculto" id="contadorRegresivo">
+            <div class="numero-contador" id="numeroContador">3</div>
+        </div>
+    </div>
+
+    <div class="modal oculto" id="modalGanado">
+        <div class="contenido-modal ganado">
+            <h2 class="titulo-modal ganado">¡Felicitaciones!</h2>
+            <p class="subtitulo-modal">¡Lo lograste!</p>
+            <button class="boton-modal ganado" id="btnJugarNuevo">Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <div class="modal oculto" id="modalPerdido">
+        <div class="contenido-modal perdido">
+            <h2 class="titulo-modal perdido">¡No lo lograste!</h2>
+            <p class="texto-info-modal">Tesoros encontrados: <span id="puntosPerdido">0</span> / 20</p>
+            <button class="boton-modal perdido" id="btnIntentarNuevo">Intentar de Nuevo</button>
+        </div>
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>

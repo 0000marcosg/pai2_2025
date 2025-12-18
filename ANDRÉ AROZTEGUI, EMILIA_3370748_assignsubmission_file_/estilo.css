@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0px;
+  overflow: hidden;
+  font-family: "Crushed", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: linear-gradient(to bottom, #b8f0b3, #c4f8c7, #fddedee3);
+  background-attachment: fixed;
+}
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+#titulo {
+  text-align: center;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.mosca {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  position: absolute;
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+}
+
+.shakeMosca {
+  animation-direction: linear;
+  position: relative;
+  animation-name: shake;
+  animation-duration: 0.3s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes shake {
+  0% {
+    transform: translate(0px)
+  }
+
+  25% {
+    transform: translate(6px, 0px)
+  }
+
+  75% {
+    transform: translate(6px, 6px)
+  }
+
+  100% {
+    transform: translate(0px)
+  }
+}
+
+.color-facil {
+  background-image: url("imagenes/facil1.gif");
+}
+
+.color-normal {
+  background-image: url("imagenes/medio1.gif");
+}
+
+.color-dificil {
+  background-image: url("imagenes/dificil1.gif");
+}
+
+.color-extremo {
+  background-image: url("imagenes/extremo1.gif");
+}
+
+#sapo {
+  height: 100px;
+  width: 100px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 50%;
+  position: fixed;
+  bottom: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+
+.lengua {
+  width: 10px;
+  height: 50px;
+  border-radius: 5px 5px 0px 0px;
+  background-color: #e23;
+  position: absolute;
+  left: 50%;
+  bottom: 49px;
+  transform: translateX(-50%) scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.18s ease;
+}
+
+.lengua.activa {
+  transform: translateX(-50%) scaleY(3);
+
+}
+
+#hud {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  display: inline-flex;
+  justify-content: center;
+}
+
+#boton-reinicio {
+  
+  font-size: 32px;
+  background: white;
+  border: 9px solid rgb(190, 38, 190);
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 8px 14px;
+  margin-left: 20px;
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+  #titulo {
+    font-size: 22px;
+    margin-top: 6px;
+  }
+
+  .mosca {
+    width: 45px;
+    height: 45px;
+    background-size: cover;
+  }
+
+  #sapo {
+    width: 80px;
+    height: 80px;
+    bottom: 90px;
+  }
+
+  #hud {
+    bottom: 20px;
+    font-size: 16px;
+  }
+
+  #boton-reinicio {
+    font-size: 26px;
+    padding: 6px 10px;
+    border-width: 6px;
+  }
+}

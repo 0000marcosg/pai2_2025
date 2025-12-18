@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categoría 1 - TouchPai</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/addons/p5.sound.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>TouchPai</h1>
+    </header>
+
+    <nav class="menu-categorias">
+        <ul>
+            <li><button class="categoria-btn active" onclick="window.location.href='index.html'"><img src="img/city.png" alt=""></button></li>
+            <li><button class="categoria-btn" onclick="window.location.href='categoria2.html'"><img src="img/jungle.png" alt="Naturaleza"></button></li>
+            <li><button class="categoria-btn" onclick="window.location.href='categoria3.html'"><img src="img/vacations.png" alt="Mar"></button></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="categoria">
+            <h2>Ciudad</h2>
+            <div class="touchpad">
+                 <div class="boton-sonido"><img src="img/school-bus.png" alt="Bondi"> </div>
+                <div class="boton-sonido"><img src="img/coffee-break.png" alt="Cafetería"></div>
+                <div class="boton-sonido"><img src="img/construction.png" alt="Construcción"></div>
+                <div class="boton-sonido"><img src="img/shopping-cart.png" alt="Shopping"></div>
+                <div class="boton-sonido"><img src="img/car.png" alt="Tráfico suave"></div>
+                <div class="boton-sonido"><img src="img/walking-the-dog.png" alt="Peatón"></div>
+                <div class="boton-sonido"><img src="img/traffic-jam.png" alt="Tráfico fuerte"> </div>
+                <div class="boton-sonido"><img src="img/central-park.png" alt="Parque urbano"></div>
+                <div class="boton-sonido"><img src="img/siren.png" alt="Sirena"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto Final Pai2</p>
+    </footer>
+
+    <script src="sketch.js"></script>
+</body>
+
+</html>

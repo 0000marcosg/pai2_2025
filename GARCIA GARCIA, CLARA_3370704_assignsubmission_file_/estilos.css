@@ -1,0 +1,32 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+
+  background: linear-gradient(120deg, #ffe7b1, #ffd2df, #bfe0ff);
+  background-size: 300% 300%;
+
+  animation: cambioColor 12s ease-in-out infinite;
+}
+
+@keyframes cambioColor {
+  0% {
+    background: linear-gradient(120deg, #ffe7b1, #ffd2df, #bfe0ff);
+    background-size: 300% 300%;
+  }
+
+  33% {
+    background: linear-gradient(120deg, #ffdfba, #ffc4e3, #b8d7ff);
+    background-size: 300% 300%;
+  }
+
+  66% {
+    background: linear-gradient(120deg, #ffd1b3, #ffb0d9, #add2ff);
+    background-size: 300% 300%;
+  }
+
+  100% {
+    background: linear-gradient(120deg, #ffe7b1, #ffd2df, #bfe0ff);
+    background-size: 300% 300%;
+  }
+}

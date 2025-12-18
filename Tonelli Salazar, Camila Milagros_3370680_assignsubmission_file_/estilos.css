@@ -1,0 +1,124 @@
+body {
+  background-image: url(img/fondo.png);
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+#flecha img {
+  width: 60px;
+  animation: flecha 1s infinite;
+}
+
+@keyframes flecha {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(15px); }
+  100% { transform: translateY(0); }
+}
+
+
+#inicio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#subirvolumen {
+  width: 200px;
+  margin-top: 20px;
+}
+
+
+#botoninicio {
+  background-color: rgb(255, 0, 0);
+  border: 3px #ccc;
+  border-radius: 50%;
+  padding: 10px;
+  cursor: pointer;
+  width: 80px;
+  height: 80px;
+}
+
+#cuenta {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 120px;
+  font-family: Arial, sans-serif;
+  color: rgb(52, 49, 46);
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.contenidocuenta {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#cuenta span {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  opacity: 0;
+  animation-name: cuenta;
+  animation-duration: 1s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: both;  
+  animation-iteration-count: 1;
+  z-index: 2;
+}
+
+.n3 { animation-delay: 0s; }
+.n2 { animation-delay: 1s; }
+.n1 { animation-delay: 2s; }
+
+@keyframes cuenta {
+  0%   { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+  10%  { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+  80%  { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
+  100% { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+}
+
+
+
+.imagenes {
+  display: none;
+}
+
+.imagenes img {
+  position: absolute;
+  width: 200px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.2s;
+}
+
+
+.imagenes img:hover {
+  transform: translateY(-5px);
+}
+
+.error {
+  animation: error 0.5s;
+}
+
+@keyframes error {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-15px); }
+  50% { transform: translateX(15px); }
+  75% { transform: translateX(-15px); }
+  100% { transform: translateX(0); }
+}

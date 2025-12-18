@@ -1,0 +1,396 @@
+/* Contenedor */
+
+#flex-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Cuerrrpo */
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-image: url(img/fondo.jpg);
+    background-size: cover;
+}
+
+/* Nube Uno */
+
+#nubeUno {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nube1.png");
+    background-size: cover;
+    position: absolute;
+    top: 5px;
+    left: 50%;
+}
+
+.movimientoNubeUno {
+    animation-name: nubimientoUno;
+    animation-duration: 8s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes nubimientoUno {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Dos */
+
+#nubeDos {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nube2.png");
+    background-size: cover;
+    position: absolute;
+    top: 25px;
+    left: 65%;
+}
+
+.movimientoNubeDos {
+    animation-name: nubimientoDos;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes nubimientoDos {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(65vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-65vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Tres */
+
+#nubeTres {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nube3.png");
+    background-size: cover;
+    position: absolute;
+    top: 75px;
+    left: 45%;
+}
+
+.movimientoNubeTres {
+    animation-name: nubimientoTres;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes nubimientoTres {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Cuatro */
+
+#nubeCuatro {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nube4.png");
+    background-size: cover;
+    position: absolute;
+    top: 125px;
+    left: 32%;
+}
+
+.movimientoNubeCuatro {
+    animation-name: nubimientoCuatro;
+    animation-duration: 13s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes nubimientoCuatro {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Vaso */
+
+#vaso {
+    background-image: url("img/vaso0.png");
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    background-position: center;
+    height: 120px;
+    width: 100px;
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+}
+
+/* Estilos Gotas */
+
+.gotaUnoEstilo {
+    height: 50px;
+    width: 25px;
+    background-image: url("img/gotas1.png");
+    background-size: cover;
+    position: absolute;
+}
+
+.gotaDosEstilo {
+    height: 50px;
+    width: 25px;
+    background-image: url("img/gotas2.png");
+    background-size: cover;
+    position: absolute;
+}
+
+.gotaTresEstilo {
+    height: 50px;
+    width: 25px;
+    background-image: url("img/gotas3.png");
+    background-size: cover;
+    position: absolute;
+}
+
+/* Nube Fondo 1 */
+
+#nubefondoUno {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nubefondo1.png");
+    background-size: cover;
+    position: absolute;
+    opacity: 25%;
+    top: 14px;
+    left: 25%;
+}
+
+.fondoUno {
+    animation-name: fondoUno;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes fondoUno {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Fondo 2 */
+
+#nubefondoDos {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nubefondo2.png");
+    background-size: cover;
+    position: absolute;
+    opacity: 25%;
+    top: 50px;
+    left: 14%;
+}
+
+.fondoDos {
+    animation-name: fondoDos;
+    animation-duration: 13s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes fondoDos {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(90vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-40vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Fondo 3 */
+
+#nubefondoTres {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nubefondo3.png");
+    background-size: cover;
+    position: absolute;
+    opacity: 25%;
+    top: 75px;
+    left: 62%;
+}
+
+.fondoTres {
+    animation-name: fondoTres;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes fondoTres {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+/* Nube Fondo 4 */
+
+#nubefondoCuatro {
+    width: 200px;
+    height: 120px;
+    background-image: url("img/nubefondo4.png");
+    background-size: cover;
+    position: absolute;
+    opacity: 25%;
+    top: 150px;
+    left: 45%;
+}
+
+.fondoCuatro {
+    animation-name: fondoCuatro;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes fondoCuatro {
+    0% { 
+        transform: translateX(0px);
+    }
+
+    25% { 
+        transform: translateX(60vw);
+    }
+
+    50% { 
+        transform: translateX(0px);
+    }
+
+    75% { 
+        transform: translateX(-60vw);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+

@@ -1,0 +1,383 @@
+﻿/* Aquí podemos resetear todos los márgenes y paddings para tener control total */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Aquí podemos hacer que el ancho incluya bordes y padding */
+}
+
+/* Aquí podemos configurar el estilo del body de toda la página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Aquí podemos aplicar un degradado */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Aquí podemos ver el contenedor principal de todo el juego */
+#contenedor_juego {
+    width: 95%;
+    max-width: 1000px; /* Aquí podemos limitar el ancho a 1000px en pantallas grandes */
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    display: flex; /* Aquí podemos organizar el contenido */
+    flex-direction: column;
+    gap: 30px; /* Aquí podemos definir el espacio entre elementos hijos */
+}
+
+/* Aquí podemos ver el panel superior que muestra el tiempo, nivel y pantallas resueltas */
+#panel_encabezado {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 16px; /* Aquí podemos definir el espacio entre tarjetas */
+    padding: 0;
+    background: transparent;
+}
+
+/* Aquí podemos ver cada tarjeta individual de información */
+.info_card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Aquí podemos aplicar un degradado */
+    padding: 24px 32px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(102, 126, 234, 0.2);
+    flex: 1; /* Aquí podemos hacer que todas las tarjetas ocupen el mismo espacio */
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* Aquí podemos aplicar una transición suave con curva */
+    border: none;
+    position: relative; /* Aquí podemos permitir efectos adicionales */
+    overflow: hidden;
+}
+
+/* Aquí podemos ver el efecto de brillo sutil en las tarjetas */
+.info_card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+    transition: left 0.5s;
+}
+
+/* Aquí podemos ver el efecto hover en las tarjetas */
+.info_card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 40px rgba(102, 126, 234, 0.35);
+}
+
+/* Aquí podemos ver el efecto de brillo al hover */
+.info_card:hover::before {
+    left: 100%;
+}
+
+/* Aquí podemos ver la etiqueta de cada tarjeta */
+.card_label {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 600;
+    text-transform: uppercase; 
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+/* Aquí podemos ver el valor de cada tarjeta */
+.card_value {
+    font-size: 36px;
+    color: white;
+    font-weight: 800; 
+    line-height: 1;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); /* Aquí podemos aplicar una sombra de texto sutil */
+}
+
+/* Aquí podemos ver el área donde aparecen los círculos del juego */
+#area_circulos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /* Aquí podemos centrar horizontalmente */
+    gap: 15px; /* Aquí podemos definir el espacio entre filas */
+    width: 100%;
+    height: 360px; /* Aquí podemos definir una altura fija para el área de juego */
+    padding: 25px;
+    border: 3px dashed #667eea;
+    border-radius: 15px;
+    background: #f9f9f9;
+    overflow: hidden; /* Aquí podemos ocultar lo que se salga del área */
+}
+
+/* Aquí podemos permitir posicionar el mensaje final dentro de este contenedor */
+#area_circulos {
+    position: relative;
+}
+
+/* Aquí podemos ver cada fila de círculos */
+.fila_circulos {
+    display: flex; /* Aquí podemos usar flexbox para los círculos en línea */
+    justify-content: center;
+    align-items: center; 
+    gap: var(--gap-dinamico, 40px); /* Aquí podemos usar una variable CSS dinámica para el espacio */
+    flex-wrap: nowrap; /* Aquí podemos evitar que se envuelvan a otra línea */
+}
+
+/* Aquí podemos ver el estilo de cada círculo individual */
+.circulo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%; /* Aquí podemos crear un círculo perfecto */
+    cursor: pointer; /* Aquí podemos cambiar el cursor a manita cuando pasamos por encima */
+    border: 3px solid transparent;
+    transition: all 0.3s ease;
+    animation: animar_entrada 0.5s ease-out; /* Aquí podemos aplicar una animación cuando aparece */
+    flex-shrink: 0; /* Aquí podemos evitar que se encoja si falta espacio */
+}
+
+/* Aquí podemos ver el efecto cuando pasamos el mouse por encima de un círculo */
+.circulo:hover {
+    transform: scale(1.1); /* Aquí podemos agrandarlo un poco (110%) */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Aquí podemos ver el efecto cuando hacemos clic en un círculo */
+.circulo:active {
+    transform: scale(0.95); /* Aquí podemos achicarlo ligeramente (95%) */
+}
+
+/* Aquí podemos ver la animación de entrada cuando aparecen los círculos */
+@keyframes animar_entrada {
+    from {
+        opacity: 0; /* Aquí podemos hacer que empiecen invisibles */
+        transform: scale(0.5); /* Aquí podemos hacer que empiecen pequeños */
+    }
+    to {
+        opacity: 1; /* Aquí podemos hacer que terminen completamente visibles */
+        transform: scale(1); /* Aquí podemos hacer que terminen en tamaño normal */
+    }
+}
+
+/* Aquí podemos ver la clase que aplicamos cuando el jugador hace clic en un círculo incorrecto */
+.anim_error {
+    animation: sacudida 0.4s ease-in-out;
+}
+
+/* Aquí podemos ver la animación de sacudida para indicar error */
+@keyframes sacudida {
+    0%, 100% {
+        transform: translateX(0) rotateZ(0deg); /* Aquí podemos mantener la posición normal al inicio y final */
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-8px) rotateZ(-2deg); /* Aquí podemos moverlo a la izquierda y rotarlo */
+    }
+    20%, 40%, 60%, 80% {
+        transform: translateX(8px) rotateZ(2deg); /* Aquí podemos moverlo a la derecha y rotarlo al otro lado */
+    }
+}
+
+/* Aquí podemos ver la clase que aplicamos cuando el jugador acierta el círculo impostor */
+.anim_exito {
+    animation: confirmacion 0.6s ease-out forwards;
+}
+
+/* Aquí podemos ver la animación de éxito: el círculo gira y desaparece */
+@keyframes confirmacion {
+    0% {
+        transform: scale(1) perspective(1000px) rotateY(0deg); /* Aquí podemos empezar normal */
+        opacity: 1; /* Aquí podemos mantenerlo completamente visible */
+    }
+    50% {
+        transform: scale(1.15) perspective(1000px) rotateY(180deg); /* Aquí podemos agrandarlo y girarlo */
+    }
+    100% {
+        transform: scale(0) perspective(1000px) rotateY(360deg); /* Aquí podemos hacerlo desaparecer y completar el giro */
+        opacity: 0; /* Aquí podemos hacerlo completamente invisible */
+    }
+}
+
+/* Aquí podemos ver la pantalla que mostramos cuando termina el juego */
+#mensaje_final {
+    position: absolute;
+    inset: 0; /* Aquí podemos cubrir todo el área (equivale a top:0; right:0; bottom:0; left:0) */
+    background: #ffffff;
+    display: flex; /* Aquí podemos centrar el contenido */
+    justify-content: center; /* Aquí podemos centrarlo horizontalmente */
+    align-items: center; /* Aquí podemos centrarlo verticalmente */
+    z-index: 1000; /* Aquí podemos colocarlo por encima de todo */
+    opacity: 1; /* Aquí podemos mantenerlo completamente visible */
+    transition: none;
+    border-radius: 0;
+    pointer-events: auto; /* Aquí podemos permitir interactuar con él */
+}
+
+/* Aquí podemos ver la clase que usamos cuando ocultamos el mensaje final */
+#mensaje_final.oculto {
+    display: none; /* Aquí podemos ocultarlo completamente */
+    opacity: 0; /* Aquí podemos hacerlo invisible */
+    pointer-events: none; /* Aquí podemos evitar interactuar con él */
+}
+
+/* Aquí podemos ver el contenido dentro del mensaje final */
+.contenido_final {
+    background: transparent; /* Aquí podemos aplicar un fondo transparente (el blanco ya está en el padre) */
+    padding: 24px; 
+    border-radius: 0;
+    text-align: center;
+    max-width: 100%;
+    box-shadow: none;
+    animation: none;
+}
+
+/* Aquí podemos ver la animación que podríamos usar para el modal (actualmente desactivada) */
+@keyframes aparecer_modal {
+    from {
+        transform: scale(0.5) translateY(-50px); /* Aquí podemos hacerlo empezar pequeño y arriba */
+        opacity: 0; /* Aquí podemos hacerlo invisible */
+    }
+    to {
+        transform: scale(1) translateY(0); /* Aquí podemos hacerlo terminar en tamaño y posición normal */
+        opacity: 1; /* Aquí podemos hacerlo visible */
+    }
+}
+
+/* Aquí podemos ver el título del mensaje final */
+.contenido_final h1 {
+    font-size: 28px; /* Aquí podemos aplicar un tamaño grande */
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* Aquí podemos ver el párrafo del mensaje final */
+.contenido_final p {
+    font-size: 18px; /* Aquí podemos aplicar un tamaño medio */
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Aquí podemos ver el número de pantallas resueltas */
+#puntuacion_final {
+    font-weight: bold;
+    color: #764ba2;
+    font-size: 28px; /* Aquí podemos aplicar un tamaño grande para destacar */
+}
+
+/* Aquí podemos ver el botón para reiniciar la partida */
+#boton_reiniciar {
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); /* Aquí podemos aplicar un degradado */
+    color: white; /* Aquí podemos definir el color del texto */
+    border: none;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px; /* Aquí podemos aplicar esquinas redondeadas */
+    cursor: pointer; /* Aquí podemos cambiar el cursor a manita */
+    transition: none;
+    margin-top: 10px;
+}
+
+/* Aquí podemos ver el efecto hover del botón (actualmente sin cambios) */
+#boton_reiniciar:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Aquí podemos ver el efecto cuando se hace clic en el botón (actualmente sin cambios) */
+#boton_reiniciar:active {
+    transform: none;
+}
+
+/* Instrucciones de teclado, sin uso */
+.instrucciones_teclado {
+    font-size: 14px;
+    color: #666;
+    margin-top: 20px;
+}
+
+.instrucciones_teclado strong {
+    color: #667eea;
+}
+
+/* Aquí podemos ver los estilos responsive para tablets y móviles */
+@media (max-width: 768px) {
+    /* Aquí podemos reducir espacios en el contenedor principal */
+    #contenedor_juego {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    /* Aquí podemos hacer que el panel de encabezado sea vertical en pantallas pequeñas */
+    #panel_encabezado {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    /* Aquí podemos ajustar las tarjetas en móviles */
+    .info_card {
+        padding: 20px 24px;
+    }
+
+    /* Aquí podemos ajustar tamaños de texto en móviles */
+    .card_label {
+        font-size: 11px; /* Aquí podemos ajustar el tamaño del label */
+        letter-spacing: 1px; /* Aquí podemos aplicar menos espaciado */
+    }
+
+    .card_value {
+        font-size: 28px; /* Aquí podemos aplicar un valor más pequeño */
+    }
+
+    /* Aquí podemos reducir el tamaño de los círculos */
+    .circulo {
+        width: 70px;
+        height: 70px;
+    }
+
+    /* Aquí podemos reducir el espacio entre círculos */
+    .fila_circulos {
+        gap: 30px;
+    }
+
+    /* Aquí podemos ver el área de los círculos para pantallas pequeñas */
+    #area_circulos {
+        gap: 20px;
+        padding: 16px;
+        height: 280px; /* Aquí podemos reducir la altura */
+    }
+
+    /* Aquí podemos ver el mensaje final */
+    .contenido_final {
+        padding: 30px;
+    }
+
+    /* Aquí podemos ver el texto del mensaje final */
+    .contenido_final h1 {
+        font-size: 28px;
+    }
+
+    .contenido_final p {
+        font-size: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

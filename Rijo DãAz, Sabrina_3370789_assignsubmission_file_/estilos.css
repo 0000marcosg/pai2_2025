@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Tipografia Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+/*fondo del estanque  */
+body {
+    background-image: url('recursos/estanque.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    position: relative; 
+}
+
+/* Título */
+#titulo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+    background-color: white;
+    color: orange;
+    padding: 5px 20px;
+    font-size: 48px;
+    font-weight: bold;
+    display: inline-block;
+    text-align: center;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Animales */
+.animal {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    cursor: pointer; 
+}
+
+#paloma {
+    background-image: url('recursos/paloma.png');
+    top: 380px;
+    left: 580px;
+}
+
+#gato {
+    background-image: url('recursos/gato.png');
+    top: 270px;
+    left: 1200px;
+}
+
+
+#pez {
+    background-image: url('recursos/pez.png');
+    top: 600px;
+    left: 1000px;
+     background-size: contain; 
+}
+
+#tortuga {
+    background-image: url('recursos/tortuga.png');
+    top: 500px;
+    left: 400px;
+}
+#pez2 {
+    background-image: url('recursos/pez2.png');
+    top: 550px;
+    left: 200px;
+    background-size: contain;
+}
+
+#pez3 {
+    background-image: url('recursos/pez3.png');
+    top: 650px;
+    left: 700px;
+    background-size: contain;
+}
+
+#gato2 {
+    background-image: url('recursos/gato2.png');
+    top: 350px;
+    left: 900px;
+}
+
+#gato3 {
+    background-image: url('recursos/gato3.png');
+    top: 350px;
+    left: 1100px;
+}
+
+.colorPez3 {
+    filter: hue-rotate(180deg);
+}
+
+
+/* Keyframes */
+@keyframes rotarPez {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes moverTortuga {
+    0% { transform: translateX(0px); }
+    50% { transform: translateX(200px); } 
+    100% { transform: translateX(0px); }
+}
+@keyframes rotarGato {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* animaciones */
+.animacionPez {
+    animation: rotarPez 2s ease-in-out; 
+}
+.animacionTortuga {
+    animation: moverTortuga 5s ease-in-out; 
+}
+
+.animacionGato3 {
+    animation: rotarGato 2s ease-in-out;
+}
+
+/* Celulares */
+@media (max-width: 768px) {
+
+    #titulo {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .animal {
+        width: 70px;
+        height: 70px;
+    }
+
+    #paloma { 
+        top: 200px; 
+        left: 20px; 
+    }
+
+    #gato { 
+        top: 120px; 
+        left: 200px; 
+    }
+
+    #pez { 
+        top: 380px; 
+        left: 60px; 
+    }
+
+    #tortuga { 
+        top: 300px; 
+        left: 20px; 
+    }
+
+    #pez2 {
+        top: 450px;
+        left: 160px;
+    }
+
+    #pez3 {
+        top: 520px;
+        left: 80px;
+    }
+
+    #gato2 {
+        top: 200px;
+        left: 120px;
+    }
+
+    #gato3 {
+        top: 100px;
+        left: 20px;
+    }
+}

@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo verde liso */
+body {
+    background-color: #39a540;
+    height: 100vh;
+    overflow: hidden;
+
+    /* FLEXBOX real */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor principal usando FLEXBOX */
+#layout {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+}
+
+/* Zona del juego */
+#game-area {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Gallina centrada */
+#gallina-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#gallina {
+    width: 220px;
+    height: auto;
+    pointer-events: none;
+}
+
+/* Huevos */
+.huevo {
+    position: absolute;
+    width: 85px;
+    pointer-events: none;
+}
+
+/* Responsive */
+
+
+@media (max-width: 900px) {
+    #gallina {
+        width: 170px;
+    }
+    .huevo {
+        width: 60px;
+    }
+}
+
+@media (max-width: 500px) {
+    #gallina {
+        width: 130px;
+    }
+    .huevo {
+        width: 45px;
+    }
+}

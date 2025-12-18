@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  height: 100vh;
+  color: white;
+  font-family: sans-serif;
+  background: linear-gradient(to bottom,
+              #00a6c8 0%,
+              #007399 30%,
+              #004766 60%,
+              #001e33 100%);
+} /* fondo estilo mar + reseteos */
+
+#barra {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  z-index: 20;
+} /* barra superior fija */
+
+#contador {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 3em;
+  font-weight: 700;
+  color: white;
+  margin: 0;
+} /* estilo del número */
+
+#btnToggle {
+  padding: 10px 20px;
+  font-size: 1em;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+} /* botón de ocultar/mostrar */
+
+#mar {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 80px);
+  overflow: hidden;
+  cursor: crosshair;
+} /* zona donde se mueven las burbujas */
+
+.burbuja {
+  position: absolute;
+  border-radius: 50%;
+  background-image: url('img/burbuja.png');
+  background-size: cover;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  z-index: 5;
+} /* estilo general de las burbujas */
+
+.alerta-pedo:hover {
+  background-color: rgb(255, 0, 0);
+  border-color: rgb(200, 0, 0);
+} /* cuando pasás sobre una peligrosa */
+
+.eliminando {
+  animation-name: desaparecer;
+  animation-duration: 0.5s;
+  animation-fill-mode: forwards;
+} /* animación al explotar */
+
+@keyframes desaparecer {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+} /* animación que achica y borra */

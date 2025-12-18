@@ -1,0 +1,232 @@
+* {
+  box-sizing: border-box;
+  font-family: "Courier New", monospace;
+}
+
+
+body {
+  /* Estructura base */
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.loading-container {
+  /* Permite animar el titulo cuando esquiva el mouse*/
+  text-align: center; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  transition: transform 1.5s ease-in-out;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.loading-text {
+  /* Cambia de color cuando está parpadeando */
+  font-size: 28px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  transition: color 0.2s ease;
+  color: #000000;
+}
+
+/* Contenedor gigante del título que se “rellena” */
+.bar {
+  position: relative;
+  width: 100%;
+  max-width: 200px;
+  height: 200px; 
+  overflow: hidden;
+  background: none;
+  border: none; 
+  flex-direction: column;
+  display: flex;
+}
+
+/* Parpadeo rojo  */
+@keyframes blinkRed {
+  0%, 100% {
+    border-color: #fff;
+    color: #fff;
+  }
+  50% {
+    border-color: #ff0000;
+    color: #ff0000;
+  }
+}
+.blinking {
+  animation: blinkRed 0.3s infinite;
+}
+
+.moving {
+  animation: moveBar 2s ease-in-out;
+}
+
+/* Efecto de boton presionado */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.pulsing {
+  animation: pulse 1.8s ease-in-out infinite;
+}
+
+.completed {
+  color: #fff;
+}
+
+.bar:hover,
+.progress:hover {
+  cursor: pointer;
+}
+
+
+
+/* Frase dinámica debajo del título */
+#fraseSeg{
+  position: relative; 
+  left: 0; right: 0;
+  text-align: center;
+  color: #1f2122;
+  font-size: 18px; 
+  margin-top: 10px;
+}
+
+/* Imagen base del título (semi transparente) */
+.img-fondo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0.2; 
+}
+
+/* Caja que se “llena” hacia arriba */
+.img-fill {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0%; 
+  overflow: hidden; 
+  transition: height 0.05s linear;
+}
+
+/* Imagen del título completo */
+.img-activa {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+
+
+/* Efecto blur de fondo para hacer mas visible el titulo */
+
+body {
+  background: transparent !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("fondo2.png") center/cover no-repeat;
+  opacity: 0.30;
+  filter: blur(2px);
+  transform: scale(1.05);
+  z-index:-1;
+}
+
+/* ===========================
+   BREAKPOINT: LAPTOPS (≤ 1200px)
+   =========================== */
+@media (max-width: 1200px) {
+
+  body {
+    height: 100vh;
+    width: 100%;
+    padding: 20px;
+  }
+
+  .bar {
+    max-width: 250px;
+    height: 250px;
+  }
+
+  .loading-text {
+    font-size: 24px;
+  }
+}
+
+
+/* ===========================
+   BREAKPOINT: TABLETS (≤ 768px)
+   =========================== */
+@media (max-width: 768px) {
+
+  body {
+    padding: 30px;
+    height: 100vh;  
+  }
+
+  .loading-container {
+    transform: scale(0.9);
+  }
+
+  .bar {
+    max-width: 200px;
+    height: 200px;
+  }
+
+  #fraseSeg {
+    font-size: 16px;
+  }
+
+  .loading-text {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+}
+
+
+/* ===========================
+   BREAKPOINT: MÓVILES (≤ 480px)
+   =========================== */
+@media (max-width: 480px) {
+
+  body {
+    padding: 20px;
+    height: 100vh;  
+    overflow: hidden;
+  }
+
+  .loading-container {
+    transform: scale(0.75);
+  }
+
+  .bar {
+    max-width: 160px;
+    height: 160px;
+  }
+
+  .loading-text {
+    font-size: 16px;
+    letter-spacing: 1px;
+  }
+
+  #fraseSeg {
+    font-size: 14px;
+    margin-top: 8px;
+  }
+}

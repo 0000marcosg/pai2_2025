@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Úrsula No Tiene Pelos en la Lengua</title>
+  <link rel="stylesheet" href="estilo.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.6.0/addons/p5.sound.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="encabezado">
+      <h1>Úrsula No Tiene Pelos en la Lengua</h1>
+      <h3>Lanza tu pregunta. Si el destino se ríe, te aviso.</h3>
+    </div>
+
+    <div class="ask">
+     <input id="preguntaInput" type="text" placeholder="Escribí tu pregunta, y enviamela con la estrella. " />
+     <button id="botonRespuesta" type="button">★</button>
+    </div>
+
+<div class="adivina">
+    <div id="ursula-container">
+        <div id="ursula-inicio" class="expresion visible"></div>
+        <div id="ursula-triste" class="expresion"></div>
+        <div id="ursula-peligro" class="expresion"></div>
+        <div id="ursula-alegre" class="expresion"></div>
+        <div id="ursula-interesante" class="expresion"></div>
+        <div id="ursula-ignorando" class="expresion"></div>
+    </div>
+</div>
+
+    <div class="estrella1"><h4>✦</h4></div>
+
+    <div class="estrella2"><h4>✦</h4></div>
+
+    
+    <div class="text">
+      <p id="respuestaTexto"></p>
+    </div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jardín Infinito</title>
+
+  <!-- Monserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+
+  <!-- Texto al inicio -->
+  <div id="title-screen">
+    <h1>Jardín Infinito</h1>
+  </div>
+
+  <!-- Canva de p5 -->
+  <div id="garden-container"></div>
+
+  <!-- Barra de herramientas -->
+  <nav id="toolbar" class="hidden">
+    <div id="left-tools" class="tools-group">
+
+      <button class="tool-btn active" id="flower-btn">
+        <img src="img/flor2.png" alt="flores">
+      </button>
+
+      <button class="tool-btn" id="tree-big-btn">
+        <img src="img/arbol1.png" alt="árbol grande">
+      </button>
+
+      <button class="tool-btn" id="tree-small-btn">
+        <img src="img/arbol3.png" alt="árbol chico">
+      </button>
+
+      <button class="tool-btn" id="reset-btn">
+        <img src="img/reinicia2.png" alt="reiniciar">
+      </button>
+
+    </div>
+
+    <div id="right-tools" class="tools-group">
+      <button class="tool-btn" id="screenshot-btn">
+        <img src="img/camara.png" alt="captura">
+      </button>
+    </div>
+  </nav>
+
+  <!-- p5 js -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/addons/p5.sound.min.js"></script>
+
+  <script src="sketch.js"></script>
+</body>
+</html>

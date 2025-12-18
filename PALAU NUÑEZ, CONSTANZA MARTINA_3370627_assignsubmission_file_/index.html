@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+  <title>Acceder</title>
+  <meta name="description" content="Proyecto PAI - plantilla inicial" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+
+<body>
+  <!-- Footer superior -->
+  <footer class="footer-top"></footer>
+
+  <main class="main-center">
+    <div class="acceder" role="main" aria-labelledby="login-title">
+      <h1 id="login-title">Acceder</h1>
+      <form action="#" method="post" class="login-form" autocomplete="on">
+        <div id="canvas-holder"></div>
+       
+        <div class="form-row">
+          <label for="usuario">Nombre de usuario</label>
+
+          <div class="form-campos">
+          <input id="username" name="username" type="input" value="" placeholder="" required />
+   
+        </div>
+        </div>
+
+        <div class="form-row">
+          <label for="contrasena">Contraseña</label>
+          <div class="form-campos">
+          <input id="contrasena" name="contrasena" type="password" value="" placeholder="" required />
+        </div>
+        </div>
+
+        <!-- captcha -->
+        <div class="form-row">
+          <label aria-hidden="true"></label>
+          <div class="captcha-container">
+            <input type="checkbox" id="robot" name="robot" />
+            <label for="robot" class="captcha-label">No soy un robot</label>
+          </div>
+        </div>
+
+        <button id="acceder" class="boton-acceder" type="button">Acceder</button>
+        <p id="texto-link" class="texto-link" style="display:none;">
+          Para acceder haz <span id="link-simulado">click</span>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <!-- Footer inferior (color azul) -->
+  <footer class="footer-bottom">
+    <div class="footer-content">
+      <div class="footer-line-1">Equipo de gestión ProEVA-FADU | Servicio de Soporte Informático | FADU | UdelaR</div>
+      <div class="footer-line-2">&copy; <span id="year"></span> Proyecto PAI</div>
+    </div>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const y = new Date().getFullYear();
+      const el = document.getElementById('year');
+      if (el) el.textContent = y;
+    });
+  </script>
+  <script src="sketch.js"></script>
+</body>
+
+</html>

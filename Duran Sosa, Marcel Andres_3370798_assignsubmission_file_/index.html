@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+  <link rel="stylesheet" href="estilos.css">
+
+  <title>DISCKEANDO</title>
+</head>
+
+<body>
+
+
+  <!----- boton inicio y cortinas ----->
+  <div class="container" id="cont">
+    <div class="cortina" id="izquierda">
+      <img src="imagenes/cortinader.jpeg">
+    </div>
+    <div class="cortina" id="derecha">
+      <img src="imagenes/cortinader.jpeg">
+    </div>
+    <div class="botonStart" id="bstart">
+      🎧 <span>Let's Play</span>
+    </div>
+
+
+
+    <!----- BANDEJA ----->
+    <div class="bandejadj" id="band">
+
+      <!----- SECTOR IZQUIERDO ----->
+      <div class="costados" id="ban1">
+        <div class="sectordisco">
+          <div class="discos" id="d1">
+            <img src="imagenes/disco1.png">
+
+            <div class="centrodisco" id="cendi1">
+              <img src="imagenes/centrorojo.png" class="centrogiro" id="cengiro1">
+            </div>
+          </div>
+        </div>
+
+        <!----- BOTONES IZQUIERDO ----->
+        <div class="sectorbotones">
+          <div class="marcoboton">
+            <div class="boton" id="b1">
+              <h4>FX</h4>
+            </div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b2"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b3"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b4">
+              <h4>FX</h4>
+            </div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b5"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b6"><img src="imagenes/speaker.png"></div>
+          </div>
+        </div>
+      </div>
+
+
+
+
+      <!----- SECTOR CENTRO ----->
+      <div class="centro" id="ban2">
+        <div class="sectorcentro" id="seccen">
+          <div class="logo">
+            <img id="disckeando" src="imagenes/disckeando.png" alt="Disckeando">
+            <div class="marcoplay" id="play">
+              <div class="botonplay">
+                <h4>▶</h4>
+              </div>
+            </div>
+          </div>
+          <div class="vumetro">
+            <div id="v1"></div>
+            <div id="v2"></div>
+            <div id="v3"></div>
+          </div>
+        </div>
+
+        <!----- BOTONES CENTRO ----->
+        <div class="botoneracentral" id="botcen">
+          <div class="marcobotc">
+            <div class="botc" id="bc1">
+              <h3>M</h3>
+            </div>
+          </div>
+          <div class="marcobotc">
+            <div class="botc" id="bc2">
+              <h3>M</h3>
+            </div>
+          </div>
+          <div class="marcobotc">
+            <div class="botc" id="bc3">
+              <h3>M</h3>
+            </div>
+          </div>
+          <div class="marcobotc">
+            <div class="botc" id="bc4">
+              <img src="imagenes/drums.png">
+            </div>
+          </div>
+          <div class="marcobotc">
+            <div class="botc" id="bc5">
+              <img src="imagenes/rythm.png">
+            </div>
+          </div>
+          <div class="marcobotc">
+            <div class="botc" id="bc6">
+              <img src="imagenes/bass.png">
+            </div>
+          </div>
+        </div>
+
+
+        <!----- SECTOR SLIDERS FADERS ----->
+        <div class="selector">
+          <div class="slider" id="s1">
+            <div class="fader">
+              <div class="pote" id="p1"><img src="imagenes/pote.jpg"></div>
+            </div>
+            <div class="display" id="disp1"></div>
+          </div>
+
+          <div class="slider" id="s2">
+            <div class="fader">
+              <div class="pote" id="p2"><img src="imagenes/pote.jpg"></div>
+            </div>
+            <div class="display" id="disp2"></div>
+          </div>
+        </div>
+
+      </div>
+
+
+
+      <!----- SECTOR DERECHO ----->
+      <div class="costados" id="ban3">
+        <div class="sectordisco">
+          <div class="discos" id="d2">
+            <img src="imagenes/disco2.png">
+
+            <div class="centrodisco" id="cendi2">
+              <img src="imagenes/centrorojo.png" class="centrogiro" id="cengiro2">
+            </div>
+          </div>
+        </div>
+        <!----- BOTONES DERECHOS ----->
+        <div class="sectorbotones">
+          <div class="marcoboton">
+            <div class="boton" id="b7"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b8"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b9">
+              <h4>FX</h4>
+            </div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b10"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b11"><img src="imagenes/speaker.png"></div>
+          </div>
+          <div class="marcoboton">
+            <div class="boton" id="b12">
+              <h4>FX</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="sketch.js"></script>
+
+</body>
+
+</html>

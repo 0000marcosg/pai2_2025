@@ -1,0 +1,60 @@
+
+body {
+  margin: 0px;
+  overflow: hidden;
+}
+
+.background {
+  background-size: cover;
+  background-position: center;
+  background: url(img/background.png);
+  background-attachment: fixed;
+  background-size: auto 100%;
+}
+
+.inodorosucio {
+  width: 200px;
+  animation: moverinodorosucio 1.5s ease-in-out infinite alternate;
+  max-width: 130%;
+  max-height: 130%;
+  margin-top: 390px;
+}
+
+@keyframes moverinodorosucio {
+  0% { transform: translateX(-10px); }
+  100% { transform: translate(1000px); }
+}
+
+#personajecaca {
+  position: absolute;
+  width: 60px;
+  height: 90px;
+  bottom: 680px;
+  right: 670px;
+}
+
+.personajecacajump {
+  animation: personajecacajump 0.3s linear;
+
+}
+
+@keyframes personajecacajump {
+  0% { bottom: 500px; }
+  100% { bottom: 100px; }
+}
+
+#charco {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url("img/charco.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none;
+  opacity: 0;
+  z-index: 9999;
+  transition: opacity 0.12s linear;
+}

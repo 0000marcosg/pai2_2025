@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body {
+    background-image: url(imagenes/castillo.jpg);
+    background-size:cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+.contenedorcajita {
+    margin-left: 0px;
+    margin-right: 0px;
+    background-color: rgba(238, 46, 190, 0.726); 
+    display: flex;          
+    flex-direction: column;  
+    align-items: center;    
+}
+
+.contenedor {
+    width: 0;
+    height: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    justify-content: center;
+    margin:auto;
+    margin-top: 50px;
+    
+}
+
+.cartita{
+    height: 150px;
+    width: 200px;
+    display: flex;
+    margin: 0;
+    animation: sacudidaHorizontal 4s ease infinite;     
+}
+
+@keyframes sacudidaHorizontal {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+  100% { transform: translateX(0); }
+}
+
+#nombre-juego {
+  color:  rgb(230, 209, 144);          
+  font-weight: bold;
+  font-size: 40px;
+  text-align: center;
+  padding: 15px;
+  font-family:'Urbanist'
+}
+
+.superposicion {
+    position: fixed;
+    background: rgba(218, 159, 196, 0.7);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+#timer, #contador {
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 18px;
+    color: rgb(230, 209, 144);
+    font-size: 30px;
+    font-family:'Urbanist'
+}
+                       
+.cartel {
+  position: fixed;
+  top: 30px;
+  right: 30px;
+  background-color:  rgb(230, 209, 144);
+  color: rgba(238, 46, 190, 0.726);
+  padding: 15px 25px; 
+  border-radius: 5px; 
+  font-family:'Urbanist';
+  font-size: 20px; 
+  font-weight: bold;
+}
+
+.barraprogreso {
+  width: 100%;
+  height: 100%;
+  background-color:rgba(238, 46, 190, 0.726);
+  border-radius: 0px; 
+  transition: width 1s linear;
+}
+
+.barracontainer{
+  width: 100%;
+  background-color:rgb(230, 209, 144);
+  border-radius: 0px; 
+  height: 20px; 
+  margin-top: -20px;
+}
+
+
+
+
+
+/* POPUP INICIAL */
+
+.popup-inicio {
+  position: fixed;
+  inset: 0; /* top:0; right:0; bottom:0; left:0 */
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 900;
+}
+
+.popup-contenido {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.popup-imagen {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 8px;
+}
+
+.popup-cerrar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  border: none;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+
+
+
+/* =========================
+    CELUuuu
+   ========================= */
+@media (max-width: 700px){
+
+  body{
+    background-attachment: scroll;
+    background-size: cover;
+  }
+
+  #nombre-juego{
+    font-size: 28px;
+    padding: 10px;
+  }
+
+  #timer, #contador{
+    font-size: 20px;
+  }
+
+  .contenedor{
+    width: 100%;
+    height: auto;
+    grid-template-columns: repeat(3, 1fr); 
+    margin-top: 20px;
+  }
+
+  .cartita{
+    width: 100px;
+    height: 130px;
+    margin: 0 auto;
+  }
+
+  .cartel{
+    top: 10px;
+    right: 10px;
+    font-size: 14px;
+    padding: 10px 15px;
+  }
+
+  .barracontainer{
+    height: 16px;
+    margin-top: 10px;
+  }
+}

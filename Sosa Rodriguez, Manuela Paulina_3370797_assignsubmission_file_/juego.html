@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+  <link rel="stylesheet" href="estilos.css">
+  <script src="sketch_juego.js"></script>
+</head>
+
+<body class="juego">
+
+  <div id="juegoWrapper">
+
+      <!-- control de sonido -->
+      <div class="control"> 
+          <button id="sonidoPrev">
+              <img src="flechas/botonizquierda.png" alt="">
+          </button>
+
+          <img id="iconoSonido" src="img/sonido.jpg" alt="">
+
+          <button id="sonidoNext">
+              <img src="flechas/botonderecha.png" alt="">
+          </button>
+      </div>
+
+      <!-- flecha arriba -->
+      <img id="btnArriba" class="tecla-arriba" src="flechas/flechaarriba.png" alt="">
+
+      <!-- contenedor: IZQ - CANVAS - DER -->
+      <div id="contenedorMeme">
+          <img id="btnIzq" class="tecla-izq" src="flechas/flechaizquierda.png" alt="">
+          
+          <div id="memeCanvas"></div>
+          
+          <img id="btnDer" class="tecla-der" src="flechas/flechaderecha.png" alt="">
+      </div>
+
+      <!-- flecha abajo -->
+      <img id="btnAbajo" class="tecla-abajo" src="flechas/flechaabajo.png" alt="">
+
+      <!-- texto -->
+          <input id="textoMeme" type="text">
+      
+
+      <!-- boton descargar -->
+      <div class="control">
+          <a href="troll.html" id="descargar">
+              <img src="img/descargar.png" alt="descargar">
+          </a>
+      </div>
+
+  </div>
+
+</body>
+</html>
+
+

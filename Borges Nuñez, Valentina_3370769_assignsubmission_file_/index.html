@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Michi Meow</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body>
+    <h1 id="titulo">El Michi dice Meow</h1>
+    <h3 id="indicacion">Seguí a los michis</h3>
+    <h4 id="ronda">Ronda: 0 🐾</h4>
+
+    <div id="container" class="game-container"> 
+      <div id="uno" class="gato"></div>
+      <div id="dos" class="gato"></div>
+      <div id="tres" class="gato"></div>
+      <div id="cuatro" class="gato"></div>
+      <div id="cinco" class="gato"></div>
+      <div id="seis" class="gato"></div> </div>
+
+    <button id="startButton">Inicio</button>
+    
+    <div id="modalGameOver" class="modal-oculto">
+        <div class="modal-contenido">
+            <img src="imagenes/gato perdedor.png" alt="Gato triste y perdedor" class="gato-perdedor-img">
+            <p>¡Nooo! Le fallaste al Michi. 😿</p>
+            <button id="restartButton">Otra vez</button>
+        </div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>

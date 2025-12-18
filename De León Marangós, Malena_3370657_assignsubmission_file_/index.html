@@ -1,0 +1,49 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+   
+    <link rel="stylesheet" href="estilos.css">
+
+    <title>PAI II</title>
+</head>
+<body>
+<div id="pantallaInicio" class="flex-container">   
+    <h1 id="titulo">The final<br><span class="hover-pan">PAI</span><span class="project"></span>project!</h1>
+     <h2 id="subtitulo"> Un sitio no apto para celìacos</h2> 
+         <div class="centro-boton">
+       <button class="hover-Start" id="CestaStart" onclick="iniciarJuego()">   </button >
+    </div>
+    
+ </div>
+
+
+ <div id="pantallaJuego" class="pantalla oculto"> 
+
+  <div class="contador-posicion">
+<h3 id="contador">panes </h3>
+ </div>
+  <div class="panaderia-container">
+    <div id="pan1"></div>
+    <div id="pan2"></div>
+    <div id="pan3"></div>
+     <div id="pan4"></div>
+     <div id="panPodrido"></div>
+</div>
+
+ <div class="contenedor">
+    <div id="cesta" class="cesta"></div>
+</div>
+
+</div>
+
+   <script src="sketch.js"></script>
+
+
+</body>
+</html>

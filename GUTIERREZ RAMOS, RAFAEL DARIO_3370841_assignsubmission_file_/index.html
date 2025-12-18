@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+  <link rel="stylesheet" href="estilos.css" />
+  <title>Captura la Foto</title>
+</head>
+<body>
+  <!-- HUD (se muestra solo al empezar) -->
+  <header id="barra" class="barra oculto">
+    <div class="item">
+      <img class="icono" src="imagenes/reloj.png" alt="Reloj" />
+      <span id="tiempoTexto">01:00</span>
+    </div>
+    <div class="item">
+      <img class="icono" src="imagenes/copa1.png" alt="Copa" />
+      <span id="puntajeTexto">0</span>
+    </div>
+  </header>
+
+  <!-- Inicio -->
+  <div id="inicio" class="overlay visible">
+    <div class="caja">
+      <h1 class="titulo">Captura la Foto</h1>
+      <img id="playImg" src="imagenes/play1.png" alt="Play" class="play" />
+      <p class="ultimo">Último puntaje: <span id="ultimoPuntaje">0</span></p>
+    </div>
+  </div>
+
+  <!-- Fin -->
+  <div id="fin" class="overlay">
+    <div class="caja">
+      <h2>Fin del juego!</h2>
+      <p>Puntaje: <strong id="puntajeFinal">0</strong></p>
+      <button id="btnReiniciar" class="btn">Volver al inicio</button>
+    </div>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>

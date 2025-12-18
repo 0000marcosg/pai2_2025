@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Juego de reacción</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+</head>
+
+<body>
+
+    <div id="container" class="flex-container">
+
+        <h1 id="titulo" class="estiloTitulo">Juego de reacción</h1>
+
+        <h3 id="consigna" class="estiloConsigna">
+            Necesitamos tu ayuda.
+        </h3>
+
+        <button id="jugar" class="botonJugar">Jugar</button>
+
+        <div id="contenedor-cuadros">
+
+            <div id="c1" class="cuadro">
+                <div class="media" id="m1"></div>
+                <div class="info" id="i1"></div>
+            </div>
+
+            <div id="c2" class="cuadro">
+                <div class="media" id="m2"></div>
+                <div class="info" id="i2"></div>
+            </div>
+
+            <div id="c3" class="cuadro">
+                <div class="media" id="m3"></div>
+                <div class="info" id="i3"></div>
+            </div>
+
+            <div id="c4" class="cuadro">
+                <div class="media" id="m4"></div>
+                <div class="info" id="i4"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="sketch.js"></script>
+</body>
+</html>

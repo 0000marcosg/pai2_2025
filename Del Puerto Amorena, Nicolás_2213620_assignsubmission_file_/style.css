@@ -1,0 +1,35 @@
+/* Reset y layout principal */
+html, body {
+    margin: 0; /* quitar margen */
+    padding: 0; /* quitar padding */
+    overflow: hidden; /* sin scroll */
+    height: 100%; /* altura completa */
+}
+
+/* Contenedor centrado arriba */
+#consignaContainer {
+    position: absolute; /* posición fija */
+    top: 20px;          /* separación superior */
+    width: 100%;        /* ancho completo */
+    text-align: center; /* centrado horizontal */
+    pointer-events: none; /* no bloquea clicks */
+}
+
+/* Texto animado */
+#consignaText {
+    display: inline-block;   /* inline para animar ancho */
+    font-family: monospace;  /* fuente tipo máquina */
+    font-size: 24px;         /* tamaño */
+    color: black;            /* color texto */
+    white-space: nowrap;     /* no saltar línea */
+    overflow: hidden;        /* recortar texto */
+    border-right: 2px solid rgba(0,0,0,0.8); /* caret */
+    padding-right: 4px;      /* espacio */
+    box-sizing: content-box; /* caja */
+    background: transparent; /* fondo transparente */
+}
+
+/* Animación de parpadeo */
+@keyframes blink {
+    50% { border-color: transparent; } /* parpadeo caret */
+}

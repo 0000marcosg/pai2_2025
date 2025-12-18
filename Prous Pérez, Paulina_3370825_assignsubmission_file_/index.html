@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- p5 y p5.sound  -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+  <title>Bridgerton Lovers</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- POPUP inicio -->
+  <div id="popup-inicio" class="popup-inicio">
+    <div class="popup-contenido">
+    <button id="popup-cerrar" class="popup-cerrar" aria-label="Cerrar aviso">×</button> 
+    <img src="imagenes/cartaInicial.jpeg" alt="Instrucciones del juego" class="popup-imagen">
+    </div>
+  </div>
+
+
+  <!-- Header/contador -->
+  <header class="contenedorcajita">
+    <div id="nombre-juego">Bridgerton Lovers</div>
+
+    <div class="statusbar">
+      <div id="contador" aria-live="polite"></div>
+      <div id="timer" aria-live="polite"><span id="time"></span></div>
+    </div>
+
+    <!-- Barra de progreso -->
+    <div id="barra-container" class="barracontainer" aria-hidden="true">
+      <div id="barra-progreso" class="barraprogreso"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="zona-sobres">
+      <div class="contenedor">
+      
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+        <div class="cartita"><img src="imagenes/misterio.png" class="misterio" alt="Carta oculta"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Overlays -->
+  <div id="superposicion" class="superposicion">
+    <img id="gif-correcto" src="imagenes/correcto.gif" style="display:inline;" alt="">
+  </div>
+
+  <div id="superposicionmal" class="superposicion">
+    <img id="gif-incorrecto" src="imagenes/incorrecto.gif" style="display:inline;" alt="">
+  </div>
+
+  <!-- Cartel de tiempo  -->
+  <div id="cartel-tiempo" class="cartel"></div>
+
+ 
+  <script src="sketch.js"></script>
+</body>
+</html>

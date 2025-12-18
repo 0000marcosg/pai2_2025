@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- tipografia-->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bahianita&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+    <!-- bibloteca p5-->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+
+    <title>Pecesillos del estanque</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <div class="flex-container">
+        <div id="inicio"></div>
+        
+        <div id="competitivo">
+            <h3> Presione ESPACIO para  activar / desactivar el modo competitivo </h3>
+        </div>
+
+        <div id="estanque" class="fondo"></div>
+
+        <div id="pez1" class="hide"></div>
+
+        <div id="pez2"class="hide"></div>
+
+        <div id="pez3"class="hide"></div>
+
+
+        <div id="puntaje">
+            <h2> Puntaje: 0</h2>
+            <div id="peces">
+                <div class="peces-puntos">
+                    <img src="multimedia/pez1.png" alt="Yamicarpa">
+
+                    <h3 class="puntos1">x0</h3>
+                </div>
+                <div class="peces-puntos">
+                    <img src="multimedia/pez2.png" alt="Rosicarpa">
+
+                    <h3 class="puntos2">x0</h3>
+                </div>
+                <div class="peces-puntos">
+                    <img src="multimedia/pez3.png" alt="Macacarpa">
+
+                    <h3 class="puntos3">x0</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="sketch.js"></script>
+
+</body>
+</html>

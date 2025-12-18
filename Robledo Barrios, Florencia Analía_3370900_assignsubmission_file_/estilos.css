@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root{
+  --icon-size: 84px;
+  --toolbar-bg: rgba(255,255,255,0.94);
+}
+
+*{box-sizing:border-box;}
+html,body{
+  height:100%;
+  margin:0;
+  font-family:'Montserrat',sans-serif;
+  background:#fff;
+}
+
+/* Pantalla inicial */
+#title-screen{
+  position:fixed;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#ffffff;
+  z-index:1000;
+  transition:opacity .6s ease, visibility .6s ease;
+}
+
+#title-screen.hidden{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+}
+
+#title-screen h1{
+  margin:0;
+  padding:0 20px;
+  font-size:64px;
+  font-weight:700;
+  color:#222;
+  text-align:center;
+}
+
+/* Canvas */
+#garden-container{
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  z-index:0;
+}
+
+/* Barra de herramientas */
+#toolbar{
+  position:fixed;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:14px;
+  width:calc(100% - 28px);
+  max-width:1100px;
+  background:var(--toolbar-bg);
+  border-radius:14px;
+  padding:10px 16px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  box-shadow:0 10px 26px rgba(0,0,0,0.09);
+  z-index:900;
+  transition:opacity .45s ease, transform .35s ease;
+}
+
+#toolbar.hidden{
+  opacity:0;
+  pointer-events:none;
+  transform:translate(-50%, 20px);
+}
+
+.tools-group{
+  display:flex;
+  gap:14px;
+  align-items:center;
+}
+
+.tool-btn{
+  width:var(--icon-size);
+  height:var(--icon-size);
+  border-radius:12px;
+  border:none;
+  padding:6px;
+  background:transparent;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+
+.tool-btn img{
+  max-width:100%;
+  max-height:100%;
+  pointer-events:none;
+}
+
+.tool-btn:hover{
+  transform:translateY(-3px);
+}
+
+.tool-btn.active{
+  box-shadow:0 8px 24px rgba(0,0,0,0.14);
+  transform:translateY(-6px) scale(1.03);
+}
+
+@media (max-width:900px){
+  :root{--icon-size:64px;}
+  #title-screen h1{font-size:44px;}
+}
+
+@media (max-width:480px){
+  :root{--icon-size:52px;}
+  #title-screen h1{font-size:32px;}
+  #toolbar{padding:8px 10px;}
+}

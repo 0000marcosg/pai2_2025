@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>bumbumbum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="see ese, ese.css">
+  <!-- p5.js para hacer el canvas y dibujar -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/p5.min.js"></script>
+  <!-- p5.sound para los sonidos -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/addons/p5.sound.min.js"></script>
+</head>
+<body>
+  <div class="game-grid">
+    <!-- barra de puntaje arriba a la izquierda -->
+    <header class="scorebar">
+      <div id="score">0</div>
+      <div id="high-score-container">
+        <span>max </span><span id="high-score">0</span>
+      </div>
+    </header>
+    
+    <!-- botón para activar/desactivar sonido -->
+    <button id="sound-toggle" class="sound-toggle" aria-pressed="false" aria-label="Alternar sonido">ON</button>
+    
+    <!-- botón del menú (las tres rayitas) -->
+    <button id="menu-toggle" class="menu-toggle" aria-controls="game-menu" aria-expanded="false" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    
+    <!-- menú desplegable con los diferentes sonidos (se crea con createElement) -->
+    <nav id="game-menu" class="menu hidden" aria-label="Menú del juego">
+      <ul>
+      </ul>
+    </nav>
+    
+    <!-- donde va el canvas del juego -->
+    <main class="canvas-wrap">
+      <div id="canvas-container"></div>
+      <!-- overlay que aparece cuando perdés (click para reiniciar) -->
+      <div id="overlay" class="hidden">
+        <p>¡Perdiste! Click para jugar de nuevo</p>
+      </div>
+    </main>
+  </div>
+  <!-- script principal del juego -->
+  <script src="jaja va.js"></script>
+</body>
+</html>

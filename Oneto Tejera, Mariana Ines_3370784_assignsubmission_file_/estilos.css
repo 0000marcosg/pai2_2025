@@ -1,0 +1,70 @@
+/* Reset */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* SIN SCROLL */
+}
+
+/*  GRID de baldosas  */
+.contenedor-baldosas {
+  display: grid;
+  width: 100vw;
+  height: auto;
+  /* 4 columnas x 3 filas → 12 baldosas */
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  margin: 0;
+  padding: 0;
+}
+
+/* Las baldosas ahora SIEMPRE son cuadradas */
+.baldosa {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  position: relative;
+  overflow: hidden;
+}
+
+.contenido-baldosa {
+  width: 100%;
+  height: 100%;
+  background-size:contain;
+  background-position: center;
+}
+
+/*  MEDIA QUERY RESPONSIVE  */
+
+@media (max-width: 768px) {
+  .contenedor-baldosas {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+  }
+}
+
+/*  EFECTOS  */
+.acierto {
+  animation: agrandar 0.4s ease-out;
+}
+
+@keyframes agrandar {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
+
+.vibrar {
+  animation: vibrar 0.4s infinite;
+}
+
+@keyframes vibrar {
+  0%   { transform: translateX(0); }
+  25%  { transform: translateX(-4px); }
+  50%  { transform: translateX(4px); }
+  75%  { transform: translateX(-4px); }
+  100% { transform: translateX(0); }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+    <title>Galaxia PAI II</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css" />
+  </head>
+  <body>
+    <div class="juego">
+      <heading>
+        <h3>GALAXIA: PAI II</h3>
+        <i id="volumen" class="fa fa-volume-off"></i>
+        <h4>LDCV_2025</h4>
+      </heading>
+
+      <h4 id='timer'>00.000</h4>
+
+      <div class="juego-container">
+        <div class="circulo circulo-5">
+          <img class="profe profe-5" src="img/profe_5.png" />
+          <div class="circulo circulo-4">
+            <img class="profe profe-4" src="img/profe_4.png" />
+            <div class="circulo circulo-3">
+              <img class="profe profe-3" src="img/profe_3.png" />
+              <div class="circulo circulo-2">
+                <img class="profe profe-2" src="img/profe_2.png" />
+                <div class="circulo circulo-1">
+                  <img class="profe profe-1" src="img/profe_1.png" />
+                  <img class="compu" src="img/compu.png" />
+                  <div class="linea-horizontal"></div>
+                  <div class="linea-vertical"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="aprobado">
+      <h1>APROBADO</h1>
+
+      <a href="index.html">VOLVER</a>
+    </div>
+
+    <div class="reprobado">
+      <h1>REPROBADO</h1>
+
+      <a href="index.html">VOLVER</a>
+    </div>
+    <script src="sketch-juego.js"></script>
+  </body>
+</html>

@@ -1,0 +1,223 @@
+/* ESTOS ESTILOS LOS DA EL CODIGOS DEL SVG escitorio*/
+
+.cls-1 {
+  fill: #af988b;
+}
+
+.cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+  stroke-width: 0px;
+}
+
+.cls-2 {
+  mix-blend-mode: screen;
+}
+
+.cls-2, .cls-3 {
+  fill: #a58c7d;
+}
+
+.cls-7 {
+  letter-spacing: 0em;
+}
+
+.cls-8, .cls-9 {
+  isolation: isolate;
+}
+
+.cls-4, .cls-9 {
+  fill: #fff;
+}
+
+.cls-5 {
+  fill: #fff9ea;
+}
+
+.cls-10 {
+  letter-spacing: -.02em;
+}
+
+.cls-11 {
+  mix-blend-mode: color-dodge;
+}
+
+.cls-9 {
+  font-family: Metropolis-Bold, Metropolis;
+  font-size: .85px;
+  font-weight: 700;
+}
+
+.cls-6 {
+  fill: #fff3d8;
+}
+
+/* LISTO ACA TERMINAN ESTILOS DEL SVG escitorio */
+
+
+
+/* ESTOS ESTILOS LOS DA EL CODIGOS DEL SVG celular */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* LISTO ACA TERMINAN ESTILOS DEL SVG celular */
+
+
+/* Responsive */
+.svg-desktop {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.svg-Celular {
+  display: none;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Imágenes responsivas */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Transición para el cambio de color en los departamentos*/
+svg polygon,
+svg path {
+  transition: fill 0.3s ease;
+}
+
+/* Giro del titulo */
+#TITULO,
+#titulo {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#TITULO.activo,
+#titulo.activo {
+  transform: rotate(360deg);
+}
+
+/* Tooltip styles */
+.tooltiptext {
+  visibility: hidden;
+  position: absolute;
+  background: #FFF9EA;
+  padding: 25px 35px;
+  border-radius: 12px;
+  font-family: Metropolis-Bold, Metropolis, sans-serif;
+  font-size: 35px;
+  font-weight: 600;
+  color: #333;
+  min-width: 400px;
+  max-width: 500px;
+  text-align: center;
+  z-index: 1000;
+  pointer-events: none;
+  line-height: 1.4;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tooltiptext.visible {
+  visibility: visible;
+}
+
+/* Estilos para los carpinchos */
+.carpincho-img {
+  position: absolute;
+  pointer-events: none;
+  z-index: 999;
+  width: 5%;
+  height: auto;
+}
+
+/* Botón de sonido */
+#boton-sonido {
+  position: fixed;
+  top: 80px;
+  left: 80px;
+  width: 5%;
+  height: auto;
+  cursor: pointer;
+  z-index: 2000;
+  transition: transform 0.2s ease;
+}
+
+#boton-sonido:hover {
+  transform: scale(1.05);
+}
+
+#boton-sonido:active {
+  transform: scale(0.98);
+}
+
+/* MEDIA QUERIES PARA CELULAR NORMAL */
+@media (max-width: 768px) {
+  .svg-desktop {
+    display: none;
+  }
+  
+  .svg-Celular {
+    display: block;
+  }
+
+  #boton-sonido {
+    width: 60px;
+    top: 30px;
+    left: 30px;
+  }
+
+  .carpincho-img {
+    width: 10%;
+  }
+
+  .tooltiptext {
+    font-size: 18px;
+    padding: 15px 20px;
+    min-width: 200px;
+    max-width: 280px;
+    border-radius: 8px;
+  }
+}
+
+/* Para pantallas muy grandes (mejorar visualización en monitores grandes) */
+@media (min-width: 1920px) {
+  #boton-sonido {
+    top: 100px;
+    left: 100px;
+  }
+
+  .carpincho-img {
+    width: 5%;
+  }
+
+  .tooltiptext {
+    font-size: 40px;
+    padding: 30px 40px;
+    min-width: 450px;
+    max-width: 600px;
+  }
+}
+
+
+/* Giro del titulo */
+#TITULO {
+  transform-box: fill-box;
+  transform-origin: center;
+}

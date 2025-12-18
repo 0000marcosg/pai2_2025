@@ -1,0 +1,284 @@
+@import url('https://fonts.googleapis.com/css2?family=Candal&display=swap');
+
+/*////////////////////// grid de memes (index.html)*/
+
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; 
+}
+
+.flex-container div,
+.blanco {
+  width: 22%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.flex-container div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.blanco {
+  border: 2px solid black;
+  transition: transform 0.2s;
+}
+
+.blanco:hover {
+  transform: scale(1.1);
+}
+
+/* animaciones de memes */
+
+@keyframes girar {
+  0% { transform: rotate(0); }
+  50% { transform: rotate(180deg); }
+  100% { transform: rotate(0); }
+}
+
+.animacionGiro,
+#uno:hover, 
+#cuatro:hover {
+  animation: girar 2s infinite;
+}
+
+@keyframes loco {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(-5deg); }
+  75% { transform: rotate(3deg); }
+}
+
+#cinco:hover,
+#dos:hover {
+  animation: loco 0.3s infinite;
+}
+
+@keyframes temblar {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+#tres:hover,
+#siete:hover {
+  animation: temblar 0.2s infinite;
+}
+
+@keyframes rebotar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+#seis:hover {
+  animation: rebotar 0.8s infinite;
+}
+
+/*////////////////////// pagina troll */
+
+.pagina-troll {
+  background-color: black;
+  color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.pagina-troll img {
+  width: 400px;
+  margin-top: 50px;
+  animation: zoom 1s infinite alternate;
+}
+
+@keyframes zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.3); }
+}
+
+/*////////////////////// juego.html */
+
+html, body {
+  margin: 0;
+}
+
+body.juego {
+  height: 100%;
+  background-image: url("img/fondo.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* wrapper general */
+#juegoWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* recuadro */
+#memeCanvas {
+  width: 400px;
+  aspect-ratio: 1/1;
+  border: 2px solid #ccc;
+}
+
+#memeCanvas canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+}
+
+/* texto alineado al canvas */
+
+#textoMeme {
+  width: 400px;
+  padding: 10px;
+  font-size: 1.2em;
+  box-sizing: border-box;
+  display: block;
+}
+
+/* flechas */
+.tecla-arriba,
+.tecla-abajo {
+  display: flex;
+  justify-content: center;
+}
+
+#contenedorMeme {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+.tecla-izq,
+.tecla-der,
+.tecla-arriba,
+.tecla-abajo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* controles */
+.control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#iconoSonido {
+  width: 30px;
+}
+
+button img {
+  width: 30px;
+  height: auto;
+  object-fit: contain;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+/* descargar */
+#descargar img {
+  width: 50px;
+}
+
+#descargar:hover {
+  transform: scale(1.1);
+}
+
+/*////////////////////// responsive */
+
+@media screen and (max-width: 768px) {
+
+  /* INDEX  */
+
+  .flex-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .flex-container div,
+  .blanco {
+    width: 90%;
+    max-width: 300px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+  }
+
+  .flex-container div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+/* TROLL  */
+
+  .pagina-troll img {
+    max-width: 90vw;
+}
+  #juegoWrapper {
+    max-width: 90vw;
+    gap: 12px;
+    align-items: center;
+  }
+
+  /* JUEGO  */
+  #memeCanvas {
+    width: 90vw;
+    aspect-ratio: 1/1;
+  }
+
+  #textoMeme {
+    width: 67vw;
+    font-size: 4vw;
+    box-sizing: border-box;
+  }
+
+  .tecla-izq,
+  .tecla-der,
+  .tecla-arriba,
+  .tecla-abajo {
+    width: 10vw;
+    height: auto;
+  }
+
+  #contenedorMeme {
+    width: 100%;
+    gap: 8px;
+  }
+
+  button img,
+  #iconoSonido {
+    width: 6vw;
+    height: auto;
+  }
+
+  #descargar img {
+    width: 10vw;
+  }
+}

@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Slab:wght@100..900&display=swap');
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto Slab", sans-serif;
+  font-size: 95%;
+  font-weight: 400 !important;
+  background: #ffffff;
+  /* fondo */
+  color: #1a1a1a;
+  /* color de texto */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding-top: 64px;
+  padding-bottom: 64px;
+  justify-content: center;
+}
+
+/* Footers */
+.footer-top {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 70px;
+  background-image: url('./images/eva.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #004a8f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 20;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  height: 13%;
+}
+
+
+.footer-bottom {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: #01255f;
+  /* color footers */
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 500;
+  z-index: 20;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 4px;
+}
+
+.footer-line-1 {
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+.footer-line-2 {
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+
+.footer-top {
+  top: 0
+}
+
+.footer-bottom {
+  bottom: 0
+}
+
+/* Centro */
+.main-center {
+  min-height: calc(100vh - 128px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-x: auto;
+}
+
+/* Contenedor */
+.acceder {
+  width: 100%;
+  max-width: 420px;
+  padding: 0;
+  text-align: left;
+  margin: 0 auto;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Título */
+.acceder h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 28px;
+  font-weight: 500;
+  color: #000;
+}
+
+/* Formulario: filas con label a la izquierda */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/*texto + campo en linea*/
+.form-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+/*textos a la izquierda de los campos*/
+.form-row label {
+  width: 130px;
+  text-align: left;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.form-campos {
+  flex: 1;
+  display: flex;
+  gap: 6px;
+}
+
+.form-campos label {
+  width: auto;
+  white-space: normal;
+  font-size: 14px;
+  font-weight: 400 !important;
+  ;
+}
+
+.form-campos input,
+.form-campos select {
+  flex: none;
+  width: 100%;
+  height: 28px;
+  padding: 4px 8px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 8px;
+  font-size: 1rem;
+}
+.form-campos input,select:focus{
+  border-color: #007bff; /* color del borde */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* sombra azul suave */
+  outline: none; 
+}
+
+
+.boton-acceder {
+  margin-top: 14px;
+  padding: 10px 0px;
+  background: grey;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  width: 150px;
+  align-self: center;
+}
+
+.boton-acceder:hover {
+  filter: brightness(.95);
+}
+
+/* Captcha: contenedor y etiqueta */
+.captcha-container {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+#robot {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* etiqueta que contiene el cuadro visual */
+.captcha-label {
+  position: relative;
+  padding-left: 28px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1rem;
+  line-height: 20px;
+  color: #1a1a1a;
+  white-space: nowrap;
+}
+
+/* cuadro visible a la izquierda de la etiqueta */
+.captcha-label::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  border: 2px solid #bfc9df;
+  border-radius: 4px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+/* estado marcado: fondo azul y marca blanca */
+#robot:checked+.captcha-label::before {
+  background: #0D33b3;
+  border-color: #0D33b3;
+}
+
+#robot:checked+.captcha-label::after {
+  content: "";
+  position: absolute;
+  left: 6px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 6px;
+  height: 12px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+}
+
+
+.texto-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: #000;
+  margin: 15px 0;
+  text-align: center;
+}
+
+#ventana-popup {
+  background-color: #fefefe;
+  margin: auto;
+  padding: auto;
+  border: 1px solid #888;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+
+}
+
+#link-acceder {
+  text-decoration: none;
+  color: #000000;
+  cursor: default;
+}
+
+#link-acceder:hover {
+  text-decoration: none;
+  color: #000000;
+}
+
+#link-simulado {
+  color: #0000EE;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#link-simulado:hover {
+  color: #0000CC;
+}
+
+#link-simulado:visited {
+  color: #551A8B;
+}
+
+/* 2. Estilo específico para el canvas */
+canvas {
+  display: block;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  pointer-events: auto;
+  /* <- Cambiado a auto para que el canvas reciba clicks */
+}
+#video-container {
+    position: absolute;
+    top: 50px; /* Ajusta la posición vertical */
+    left: 50px; /* Ajusta la posición horizontal */
+    z-index: 1; /* Fondo: Detrás del canvas */
+}

@@ -1,0 +1,158 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Chicle&display=swap');
+
+
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.contador
+{
+  text-align: center;
+}
+
+#container {
+  width: 100%;
+  height: 100vh;
+  position: relative; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+body{
+    overflow: hidden; 
+}
+
+.imagenFondo{
+
+    background-image: url("imagenes/fondopagina.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+.contador {
+  text-align: top;
+  width: 100%;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-family: "Chicle", serif;
+  color: darkgreen;
+  font-size: 2em;
+  z-index: 10;
+}
+
+.vaca {
+  position: absolute;
+  width: 120vw;
+  max-width: 1200px;
+  height: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); 
+}
+
+.vacamu {
+  width: 120vw;
+  max-width: 1200px;  
+  height: auto;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); 
+}
+
+
+.balde {
+  position: absolute;
+  width: 20vw;     
+  max-width: 180px;
+  height: auto;        
+  left: 50%;
+  margin-top: 35vw;
+  animation: moverbalde 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes moverbalde {
+  0% { transform: translateX(-350%); }
+  100% { transform: translateX(250%); }
+}
+
+
+
+.chorro {
+  background-image: url("imagenes/leche.png");
+  position: absolute;
+  width: 60px;         
+  height: 120px;      
+  top: 68%;            
+  left: 55%;            
+  transform: translate(-50%, 0);  
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: none;        
+  z-index: 5;           
+}
+
+.pajarito {
+  background-image: url("imagenes/pajaro.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 15vw; 
+  height: 15vh;
+  position: absolute;
+  top: 10%;  
+  left: 70%;
+  transition-property: transform;
+  transition-duration: 2s;
+}
+
+.pajarito:hover {
+   transform: rotate(360deg);
+
+}
+
+/* adaptabilidad a pantallas*/
+@media (max-width: 768px) {
+
+
+  .vaca, .vacamu {
+    width: 90vw;
+    max-width: 500px;
+    top: 65%;  
+    left: 50%;
+  }
+
+ 
+  .balde {
+    width: 15vw;          
+    max-width: 120px;
+    height: auto;
+    top: 73%;          
+    margin-top: 0;      
+    transform: translateX(-50%);
+    animation: moverbalde 2.5s ease-in-out infinite alternate;
+  }
+
+  .chorro {
+    width: 4%;
+    top: 72%;            
+  }
+  
+  .pajarito {
+    width: 25vw;
+    max-width: 80px;
+    top: 20%;
+    left: 65%;
+  }
+
+  
+  .contador {
+    font-size: 1.6rem;     
+  }
+}

@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Dawning+of+a+New+Day&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.flex-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-image: url(img/Documento\ \(1\)\ \(2\).png);
+    background-size: cover;
+   
+    height: 100vh;
+    background-repeat: no-repeat;
+    flex-wrap: wrap;
+}
+
+
+.estiloTitulo{
+    text-align: center;
+    width: 100%;
+    font-size: 60px;;
+    font-family: "Dawning of a New Day", cursive;
+    color: rgb(255, 254, 235);
+    margin-top: 15px;
+}
+
+.moverEstrella{
+    position:absolute;
+    width: 70px;
+    height: 70px;
+    animation-name: trasladar;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    
+  }
+
+
+  @keyframes trasladar {
+    0%   { top: 10%; left: 3%; }
+    25%  { top: 30%; left: 80%; }
+    50%  { top: 80%; left: 50%; }
+    100% { top: 20%; left: 10%;}
+    75%  { top: 80%; left: 30%; }
+    
+  }
+
+  .moverEstrella2{
+    position:absolute;
+    width: 20px;
+    height: 20px;
+    animation-name: trasladar2;
+    animation-duration: 6s;
+    animation-iteration-count: infinite;
+    
+  }
+
+
+  @keyframes trasladar2 {
+    0%   { top: 50%; left: 10%; }
+    25%  { top: 70%; left: 40%; }
+    50%  { top: 40%; left: 80%; }
+    75%  { top: 20%; left: 30%; }
+    100% { top: 50%; left: 10%; }
+  }
+
+    .moverEstrella3{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar3;
+        animation-duration: 8s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar3 {
+        0%   { top: 20%; left: 60%; }
+        25%  { top: 80%; left: 20%; }
+        50%  { top: 30%; left: 10%; }
+        75%  { top: 50%; left: 70%; }
+        100% { top: 20%; left: 60%; }
+    }
+
+    .moverEstrella4{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar4;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar4 {
+        0%   { top: 10%; left: 3%; }
+        25%  { top: 30%; left: 80%; }
+        50%  { top: 60%; left: 20%; }
+        75%  { top: 20%; left: 50%; }
+        100% { top: 10%; left: 3%; }
+    }
+
+    .moverEstrella5{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar5;
+        animation-duration: 12s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar5 {
+        0%   { top: 10%; left: 10%; }
+        25%  { top: 70%; left: 80%; }
+        50%  { top: 40%; left: 30%; }
+        75%  { top: 85%; left: 60%; }
+        100% { top: 10%; left: 10%; }
+    }
+
+    .moverEstrella6{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar6;
+        animation-duration: 14s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar6 {
+        0%   { top: 5%; left: 70%; }
+        25%  { top: 60%; left: 20%; }
+        50%  { top: 90%; left: 50%; }
+        75%  { top: 40%; left: 80%; }
+        100% { top: 5%; left: 70%; }
+    }
+
+    .moverEstrella7{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar7;
+        animation-duration: 16s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar7 {
+        0%   { top: 30%; left: 5%; }
+        25%  { top: 75%; left: 40%; }
+        50%  { top: 20%; left: 85%; }
+        75%  { top: 60%; left: 15%; }
+        100% { top: 30%; left: 5%; }
+    }
+
+    .moverEstrella8{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar8;
+        animation-duration: 8s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar8 {
+        0%   { top: 70%; left: 6%; }
+        25%  { top: 85%; left: 20%; }
+        50%  { top: 90%; left: 15%; }
+        75%  { top: 6%; left: 15%; }
+        100% { top: 40%; left: 75%; }
+    }
+
+    .moverEstrella9{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar9;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar9 {
+        0%   { top: 31%; left: 70%; }
+        25%  { top: 23%; left: 50%; }
+        50%  { top: 2%; left: 30%; }
+        75%  { top: 69%; left: 25%; }
+        100% { top: 10%; left: 60%; }
+    }
+
+    .moverEstrella10{
+        position:absolute;
+        width: 50px;
+        height: 50px;
+        animation-name: trasladar10;
+        animation-duration: 12s;
+        animation-iteration-count: infinite;
+        
+    }
+
+    @keyframes trasladar10 {
+        0%   { top: 70%; left: 15%; }
+        25%  { top: 85%; left: 50%; }
+        50%  { top: 10%; left: 5%; }
+        75%  { top: 66%; left: 35%; }
+        100% { top: 32%; left: 4%; }
+    }
+
+.estiloMeme1{
+    background-image: url(img/meme1.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    margin: 10px;
+    position: relative;
+}
+
+.estiloMeme2{
+    background-image: url(img/meme2.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+   
+    
+}
+
+.estiloMeme3{
+    background-image: url(img/meme3.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    
+}
+
+.estiloMeme4{
+    background-image: url(img/meme4.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+   
+    
+}
+
+.estiloMeme5{
+    background-image: url(img/meme5.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    
+  
+}
+
+.estiloMeme6{
+    background-image: url(img/meme6.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    
+  
+}
+
+.estiloMeme7{
+    background-image: url(img/meme7.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+   
+}
+
+.estiloMeme8{
+    background-image: url(img/meme8.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+
+}
+
+.estiloMeme9{
+    background-image: url(img/meme9.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+ 
+}
+
+.estiloMeme10{
+    background-image: url(img/meme10.PNG);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+ 
+}
+
+.estiloMeme11{
+    background-image: url(img/meme11.PNG);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+ 
+}
+
+.estiloMeme12{
+    background-image: url(img/meme12.PNG);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+ 
+}
+
+ .ocultar{
+    display: none;
+    }
+
+   
+@media only screen and (max-width: 600px) {
+
+    /*titulo*/
+    .estiloTitulo {
+        font-size: 30px; 
+        margin-top: 15px;
+    }
+
+    /*memes mas chiquitos*/
+    .estiloMeme1, .estiloMeme2, .estiloMeme3,
+    .estiloMeme4, .estiloMeme5, .estiloMeme6,
+    .estiloMeme7, .estiloMeme8, .estiloMeme9 {
+        width: 120px;     
+        height: 120px;
+        
+       
+        position: absolute;
+        top: 55px;       
+        left: 50%;        
+        transform: translateX(-50%);
+        
+        margin: 0;        
+        z-index: 100;       
+    }
+
+    .flex-container {
+        background-position: center;
+        background-attachment: static; 
+    }
+}

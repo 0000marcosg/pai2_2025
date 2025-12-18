@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantalla de carga interactiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="loading-container " id="loader">
+
+    <div class="loading-text" id="loadingText">Loading...?</div>
+
+    <div class="bar" id="bar">
+      <img src="titulo.png" alt="Título base" class="img-fondo">
+
+      <!-- Esta capa permite “revelar” el título con un recorte animado -->
+      <div class="img-fill">
+        <img src="titulo.png" alt="Título completo" class="img-activa">
+      </div>
+    </div>
+
+    <!-- Frase dinámica debajo del título -->
+    <div id="fraseSeg" class="frase"></div>
+
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

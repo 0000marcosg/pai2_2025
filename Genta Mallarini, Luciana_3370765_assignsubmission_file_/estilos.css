@@ -1,0 +1,153 @@
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    
+}
+/*estilo pantalla*/
+#pantalla{
+    height:80vh;
+    width: 100vh;
+    background-color: rgb(0, 0, 0);
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    margin: 40px; 
+    position: relative; 
+    overflow: hidden; /*para que el contenido extra no se salga de la pantalla*/
+} 
+
+/*ajustes reproductor dibujitos*/
+#videoPlayer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5; /*dibujito va arriba del fondo y abajo de la interferencia */
+    object-fit: cover;
+}
+
+/*estilo interferencia */
+#interferenceOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    z-index: 10; /*arriba del dibujito cuando esta activa*/
+    cursor: pointer; 
+}
+
+/*interferencia inactiva desaparece*/
+.hidden-overlay {
+    display: none !important; 
+}
+
+/*estilo video inter*/
+#interferenceVideo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/*contenedor mano*/
+#contenedormano {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+}
+
+/*estilo mano*/
+.mano-hit {
+    position: absolute;
+    width: 600px; 
+    height: 450px;
+    background-image: url('recursos/img/mano.png');
+    background-repeat: no-repeat; 
+    background-size: contain; 
+    z-index: 20; 
+    transform: translate(-50%, -50%); 
+    pointer-events: none; 
+    opacity: 0.8;
+}
+
+
+body{ 
+background-color: black; 
+}
+
+.flex-container
+{background-image:url(recursos/img/livingtele.png);
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-attachment: fixed;} /*fondo tele*/
+
+/*estilo imgs logos*/
+.flex-container div img {
+    max-width: 90%; 
+    max-height: 100%; 
+    object-fit: contain; 
+    height: auto; 
+}
+
+/*estilo color botones*/
+#uno {
+    background-color: lightsalmon; 
+    color: rgb(129, 70, 3);
+    cursor: pointer;
+    width:  50%;  
+    box-sizing: border-box;  
+    height: 100px;
+    padding: 0 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#dos {
+    background-color: lightskyblue; 
+    color: rgb(52, 6, 96);
+    cursor: pointer;
+    width:  50%;  
+    box-sizing: border-box;  
+    height: 100px;
+    padding: 0 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#tres {
+    background-color: lightslategray; 
+    color: rgb(71, 70, 70);
+    cursor: pointer;
+    width:  50%;  
+    box-sizing: border-box;  
+    height: 100px;
+    padding: 0 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cuatro {
+    background-color:lightgreen; 
+    color: rgb(1, 68, 1);
+    cursor: pointer;
+    width:  50%;  
+    box-sizing: border-box;  
+    height: 100px;
+    padding: 0 10px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

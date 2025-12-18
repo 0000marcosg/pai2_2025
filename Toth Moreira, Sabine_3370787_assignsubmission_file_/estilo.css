@@ -1,0 +1,116 @@
+/*Tipografia*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap'); 
+
+/*Estilos generales*/
+body {
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 32px 24px;
+    background-color: black;
+    color: whitesmoke;
+    text-align: center;
+    overflow: hidden;
+}
+
+.mood-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+    max-width: 960px;
+}
+
+/*Botones*/
+.botones {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Mantiene la imagen anclada a la circunferencia */
+    font-size: 18px;
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.botones img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: inherit;
+}
+
+/*Volver*/
+.volver {
+    margin-bottom: 32px;
+    font-size: 80px;
+    text-decoration: none;
+    color: whitesmoke;
+    width: 96px;
+    height: 96px;
+    display: inline-flex;
+    position: absolute;
+    top:32px;
+    left: 32px;
+    padding: 8px;
+    border-radius: 50%;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+}
+
+#indicador-teclado {
+    width: min(400px, 80vw);
+    max-width: 800px;
+}
+
+#indicador-espacio {
+    position: absolute;
+    bottom: 40px;
+    width: min(300px, 80vw);
+    max-width: 400px;
+}
+/* Responsive */
+@media (max-width: 900px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    .botones {
+        width: 180px;
+        height: 180px;
+    }
+}
+
+@media (max-width: 600px) {
+    .mood-grid {
+        gap: 16px;
+    }
+
+    .botones {
+        width: 150px;
+        height: 150px;
+    }
+
+    .volver {
+        width: 48px;
+        height: 48px;
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 400px) {
+    .botones {
+        width: 120px;
+        height: 120px;
+    }
+}
+

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+    
+    background-image: url("img/pasto.png");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+}
+
+#mesa {
+    margin: 0 auto;
+    width: 540px;
+    height: 540px;
+    background-image: url("img/tierra.png");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+    border: 2px solid #2a1a03;
+   display: flex;
+   flex-wrap: wrap;
+}
+
+
+#mesa div {
+    width: 180px;
+    height: 180px;
+    background-image: url("img/agujero.png");
+    background-size: 120px 120px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#mesa div img {
+    width: 100px;
+    height: 100px;
+}
+
+
+#mesa {
+    cursor: url('img/martillo.cur'), auto;
+}
+
+#customCursor {
+    position: fixed;
+    width: 70px;
+    height: 70px;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    display: none;
+    z-index: 9999;
+}

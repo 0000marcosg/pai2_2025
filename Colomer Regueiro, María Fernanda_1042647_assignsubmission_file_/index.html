@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Aquí podemos hacer que sea página responsive y se adapte a móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Impostor - Encuentra el Círculo Diferente</title>
+    <!-- Aquí podemos cargar la librería p5.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+    <!-- Aquí podemos cargar el sonido de p5.js para poder reproducir efectos de audio -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Aquí podemos ver el div que contiene todo el juego -->
+    <div id="contenedor_juego">
+        <!-- Aquí podemos ver el panel superior para la información del juego -->
+        <div id="panel_encabezado">
+            <!-- Aquí podemos ver el tiempo restante de la partida -->
+            <div class="info_card">
+                <span class="card_label">Tiempo</span>
+                <span class="card_value" id="tiempo_restante">60s</span>
+            </div>
+            <!-- Aquí podemos ver el nivel en el que está el jugador -->
+            <div class="info_card">
+                <span class="card_label">Nivel</span>
+                <span class="card_value" id="nivel_actual">1</span>
+            </div>
+            <!-- Aquí podemos ver las pantallas resueltas -->
+            <div class="info_card">
+                <span class="card_label">Resueltos</span>
+                <span class="card_value" id="resueltos">0</span>
+            </div>
+        </div>
+
+        <!-- Aquí podemos ver el div donde aparecen los círculos del juego -->
+        <div id="area_circulos">
+            <!-- Aquí podemos ver el mensaje final que aparece cuando termina la partida, inicialmente lo ocultamos -->
+            <div id="mensaje_final" class="oculto">
+                <div class="contenido_final">
+                    <h1>¡Fin del Juego!</h1>
+                    <p>Pantallas resueltas: <span id="puntuacion_final">0</span></p>
+                    <button id="boton_reiniciar">Reiniciar Partida</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Aquí podemos ver el archivo JavaScript donde está toda la lógica del juego -->
+    <script src="sketch.js"></script>
+</body>
+</html>
+
+

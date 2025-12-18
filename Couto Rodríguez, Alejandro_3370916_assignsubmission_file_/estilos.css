@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: url("imagenes/casino.png") center/cover no-repeat;
+  color: #FFC72E;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  color: #F13B1D;
+  font-size: clamp(20px, 5vw, 50px);
+  margin-bottom: 25px;
+  text-align: center;
+  font-family: "Silkscreen", "Times New Roman", Times, serif;
+}
+
+
+.game-box {
+  display: flex;
+  margin-bottom: 15px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.85);
+  border: 2px solid #FFC72E;
+  border-radius: 16px;
+  padding: 40px;
+  width: 25%;
+  height: 50%;
+  gap: 8px;
+  box-shadow: 0 0 25px #ffd70080,
+    inset 0 0 15px rgba(255, 255, 255, 0.1);
+
+}
+
+.info-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.contador {
+  position: relative;
+  padding: 25px 40px;
+  font-size: 72px;
+  font-weight: bold;
+  border-radius: 18px;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+
+
+@keyframes subtleGlow {
+  0% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 0.75;
+  }
+
+  100% {
+    opacity: 0.45;
+  }
+}
+
+button {
+  background: #FFC72E;
+  border: none;
+  color: #1e293b;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: linear-gradient(180deg, #ffdf70, #FFC72E);
+  transform: scale(0.7);
+}
+
+button:not(:disabled) {
+    transform: scale(1.05);
+    background: #FFC72E; 
+    color: #000;
+    border-color: #FFC72E;
+    cursor: not-allowed;
+}
+
+button:disabled {
+    transform: scale(0.9);
+    background: #807f7f;
+    color: #cfcccc;
+    border-color: #424040;
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#objetivo {
+  display: inline-block;
+  margin-left: 8px;     
+  font-size: 2rem;        
+  font-weight: bold;
+}
+
+#puntaje {
+  font-size: 16px;
+  color: #FFC72E;
+  text-shadow: 0 0 10px #ffffff;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#hidden {
+  color: #FFC72E;
+  font-size: 16px;
+  min-height: 18px;
+}
+
+.btn-box {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+@keyframes flame {
+  0% {
+    text-shadow: 0 0 8px #F13B1D;
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  40% {
+    text-shadow: 0 0 20px #ff8c00f2, 0 0 40px #ff3c0099;
+    transform: translateY(-3px);
+    opacity: 1;
+  }
+
+  100% {
+    text-shadow: 0 0 12px #F13B1D;
+    transform: translateY(0);
+    opacity: 0.95;
+  }
+}
+
+
+.contador.flame-anim {
+  position: relative;
+  animation: flame 0.35s infinite ease-in-out;
+  color: #FFC72E;
+ 
+  will-change: transform, text-shadow;
+}
+
+.contador.flame-anim::before {
+  content: attr(data-text);
+ 
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  filter: blur(8px) saturate(140%);
+  opacity: 0.6;
+  transform: translateY(2px);
+  text-align: center;
+  display: inline-block;
+  white-space: nowrap;
+  color: #ff8c00f2;
+}
+
+
+.contador.perdio {
+  color: #ff4c4c;
+  text-shadow:
+      0 0 10px #ff4c4c,
+      0 0 22px #7a0000;
+  border-color: #ff4c4c;
+}
+
+.contador.gano {
+  color: #FFC72E; 
+  text-shadow:
+      0 0 8px #ffdf70,
+      0 0 16px #ffd70080,
+      0 0 28px #ffdf70;
+  border-color: #ffdf70;
+  
+}
+.contador.oculto {
+  filter: blur(15px);
+  opacity: 0.4;
+}
+
+button {
+  cursor: pointer !important;
+}
+@keyframes winPulse {
+  0% {
+    color: #FFC72E;
+    text-shadow:
+      0 0 6px #b5933f,
+      0 0 14px #ffd70080,
+      0 0 22px #ffdf70;
+    transform: scale(1.05);
+  }
+  100% {
+    color: #fff7c9;
+    text-shadow:
+      0 0 10px #ffdf70,
+      0 0 22px #ffd70080,
+      0 0 40px #ffdf70;
+    transform: scale(1.1);
+  }
+}

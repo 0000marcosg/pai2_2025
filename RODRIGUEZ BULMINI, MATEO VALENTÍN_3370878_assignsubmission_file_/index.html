@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skater Interactivo</title>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.8/lib/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fondo y piso -->
+    <div id="fondo"></div>
+    <div id="piso"></div>
+
+    <!-- Skater -->
+    <div id="skater"></div>
+
+    <!-- UI: puntaje e instrucciones -->
+    <div id="ui">
+        <div id="score-container">Puntaje: <span id="score">0</span></div>
+        
+        <!-- Instrucciones PC -->
+        <div id="instructions">
+            <div id="ctrl-instruction">• <b>Ctrl</b> = Activar Movimiento</div>
+            <div id="click-instruction">• <b>Clic izquierdo</b> = Saltar</div>
+        </div>
+
+        <!-- Indicador de movimiento -->
+        <div id="movement-indicator">🔴</div>
+    </div>
+
+    <!-- Botones móviles -->
+    <div id="jump-btn">🆙</div>
+    <div id="move-btn">➡️</div>
+
+    <!-- Texto flotante salto -->
+    <div id="float-text">💥👏<br>+10</div>
+
+    <!-- Script JS -->
+    <script src="skater.js"></script>
+</body>
+</html>

@@ -1,0 +1,450 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background-color: black;
+}
+
+.container {
+  display: grid;
+  height: 100vh;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: 1fr;
+}
+
+.cielo {
+  grid-row: 1;
+  background-image: url('img/cielo.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+.pasto {
+  grid-row: 2;
+  background-image: url('img/pasto.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.botones {
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.vaca {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  background: url('img/vaca.png') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  opacity: 1;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+}
+
+.vaca img {
+  pointer-events: auto;
+}
+
+.nave {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  width: 220px;
+  height: 150px;
+  background: url('img/nave.png') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  animation: flotar 3s ease-in-out infinite;
+  cursor: pointer;
+}
+
+@keyframes flotar {
+  0% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) translateY(-10px);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+}
+
+/* Botones*/
+#botonRojo {
+  position: fixed;
+  bottom: 10%;
+  left: 35%;
+  background-color: red;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonRojo:hover {
+  background-color: rgb(255, 68, 0);
+  transform: scale(1.05);
+}
+
+#botonVerde {
+  position: fixed;
+  bottom: 10%;
+  left: 40%;
+  background-color: green;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonVerde:hover {
+  background-color: rgb(45, 180, 0);
+  transform: scale(1.05);
+}
+
+#botonAzul {
+  position: fixed;
+  bottom: 10%;
+  left: 45%;
+  background-color: blue;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonAzul:hover {
+  background-color: rgb(0, 72, 255);
+  transform: scale(1.05);
+}
+
+#botonCyan {
+  position: fixed;
+  bottom: 10%;
+  left: 50%;
+  background-color: cyan;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonCyan:hover {
+  background-color: rgb(166, 255, 255);
+  transform: scale(1.05);
+}
+
+#botonMagenta {
+  position: fixed;
+  bottom: 10%;
+  left: 55%;
+  background-color: magenta;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonMagenta:hover {
+  background-color: rgb(246, 103, 246);
+  transform: scale(1.05);
+}
+
+#botonYellow {
+  position: fixed;
+  bottom: 10%;
+  left: 60%;
+  background-color: yellow;
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonYellow:hover {
+  background-color: rgb(255, 255, 124);
+  transform: scale(1.05);
+}
+
+#botonK {
+  position: fixed;
+  bottom: 10%;
+  left: 65%;
+  background-color: rgb(11, 11, 11);
+  border: none;
+  outline: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#botonK:hover {
+  background-color: rgb(16, 16, 16);
+  transform: scale(1.05);
+}
+
+.rayo {
+  position: fixed;
+  bottom: 10%;
+  left: 50%;
+  background-color: rgba(255, 0, 221, 0.077);
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  width: 170px;
+  height: 360px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  opacity: 0;
+  animation-name: rayo;
+  pointer-events: none;
+  align-items: center;
+  transform: translate(-50%, -50%);
+}
+
+@keyframes rayo {
+  0% {
+    opacity: 0;
+    transform: rotate(0deg);
+  }
+
+  100% {
+    opacity: 1;
+    transform: rotate(0deg);
+  }
+}
+
+#rayoRojo {
+  background-color: rgba(255, 0, 0, 0.289);
+}
+
+#rayoVerde {
+  background-color: rgba(4, 255, 0, 0.289);
+}
+
+#rayoAzul {
+  background-color: rgba(4, 0, 255, 0.289);
+}
+
+#rayoCyan {
+  background-color: rgba(0, 255, 238, 0.289);
+}
+
+#rayoMagenta {
+  background-color: rgba(255, 0, 221, 0.289);
+}
+
+#rayoYellow {
+  background-color: rgba(251, 255, 0, 0.289);
+}
+
+#rayoK {
+  background-color: rgba(157, 0, 255, 0.289);
+}
+
+.animacionRayo {
+  animation: parpadeoluz 0.5s ease forwards;
+  animation-iteration-count: infinite;
+}
+
+@keyframes parpadeoluz {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  60% {
+    opacity: 0;
+    transform: scale(1);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.bailaRojo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailaRojo.gif') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotavaca 3s ease-in-out infinite;
+}
+
+.bailaVerde {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailaVerde.png') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotaverde 15s linear infinite;
+}
+
+@keyframes flotaverde {
+  0% {
+    transform: translate(-50%, -50%) translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(-50%, -50%) translateY(-30px) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) translateY(0) rotate(180deg);
+  }
+
+  75% {
+    transform: translate(-50%, -50%) translateY(-30px) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) translateY(0) rotate(360deg);
+  }
+}
+
+.bailaAzul {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailaAzul.gif') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotavaca 3s ease-in-out infinite;
+}
+
+.bailaMagenta {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailamagenta.gif') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotavaca 3s ease-in-out infinite;
+}
+
+.bailaYellow {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailaYellow.gif') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotavaca 3s ease-in-out infinite;
+}
+
+.bailaCyan {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: url('img/bailaCyan.png') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  animation: flotavaca 3s ease-in-out infinite;
+}
+
+.bailaK {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  background: url('img/bailaK.png') no-repeat center/contain;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  cursor: pointer;
+  animation: flotak 6s ease-in-out infinite;
+}
+
+@keyframes flotak {
+  0% {
+    transform: translate(-50%, -50%) translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-30px) rotate(3deg);
+  }
+  100% {
+    transform: translate(-50%, -50%) translateY(0) rotate(-3deg);
+  }
+}
+
+@keyframes flotavaca {
+  0% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-30px);
+  }
+  100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+}
+
+@keyframes flotanBotones {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+.flotando {
+  animation: flotanBotones 5s ease-in-out infinite;
+}
+
+
+
+

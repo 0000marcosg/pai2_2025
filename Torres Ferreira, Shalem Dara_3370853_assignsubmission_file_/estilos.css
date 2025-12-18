@@ -1,0 +1,156 @@
+.colorFondo {
+  background-image:url("img/Fondo.jpg");
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  }
+  
+  #container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 100vh; 
+  }
+  
+  .personajeuno {
+  width: 80px;
+  height: auto;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  }
+  
+  .personajedos {
+  width: 80px;
+  height: auto;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  }
+  
+  .personajetres {
+  width: 60px;
+  height: auto;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  }
+  
+  #personajes, #fruta {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  user-select: none;
+  }
+  #personaje {
+  transition: width 0.3s, height 0.3s;
+  }
+  
+  /* wrappers para superponer imágenes y animación de parpadeo */
+  .personaje-wrapper{
+  position: relative;
+  width: 200px; /* ajustar tamaño global o con media queries */
+  height: 200px;
+  display: inline-block;
+  vertical-align: middle;
+  pointer-events: none; /* evita capturar clicks si manejas interacción por canvas */
+  }
+  
+  .personaje-wrapper img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: opacity 120ms ease;
+  pointer-events: none;
+  }
+  
+  /* la imagen cerrada empieza oculta */
+  .p-closed {
+  opacity: 0;
+  }
+  
+  /* clase que muestra ojos cerrados */
+  .p-closed.show {
+  opacity: 1;
+  }
+  
+  /* si quieres que la imagen abierta se oculte durante el parpadeo (opcional) */
+  .p-open.hidden {
+  opacity: 0;
+  }
+  
+  /* responsive: ajustar wrapper en móvil */
+  @media (max-width: 768px) {
+  .personaje-wrapper { width: 120px; height: 120px; }
+  } 
+  
+  /* Estilos personalizados para animaciones y la pantalla de juego */
+  
+  #fruit {
+  position: absolute;
+  font-size: 3rem;
+  cursor: pointer;
+  user-select: none;
+  transition: top 0.1s linear, left 0.1s linear, transform 0.2s ease-out, opacity 0.3s ease-out;
+  z-index: 20;
+  display: none; /* Oculto inicialmente */
+  }
+  
+  /* Animación de salto inicial (Arriba y abajo) */
+  @keyframes salto {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-30px) scale(1.05); }
+  }
+  
+  .salto {
+  animation: salto 0.8s ease-in-out infinite;
+  }
+  
+  /* Animación de explosión */
+  @keyframes explosión {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.8; filter: brightness(200%); }
+  100% { transform: scale(0); opacity: 0; }
+  }
+  
+  .explosión {
+  animation: explode 0.5s ease-out forwards;
+  }
+  
+  /* Animación de movimiento de la fruta (difícil de clickear) */
+  @keyframes movimiento-fruta {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(50px, -50px); }
+  50% { transform: translate(-30px, 60px); }
+  75% { transform: translate(-70px, -20px); }
+  100% { transform: translate(0, 0); }
+  }
+  .movimiento-fruta {
+  animation: movimiento-fruta 1s ease-in-out infinite alternate;
+  }
+  
+  /* Estilos para el contador de puntuación */
+  #puntaje {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  }
+  
+  /*para que se pueda ver en celular*/
+  @media(max-width: 700px) {
+  .row {
+  flex-direction: column;
+  }
+  }
+
+ 

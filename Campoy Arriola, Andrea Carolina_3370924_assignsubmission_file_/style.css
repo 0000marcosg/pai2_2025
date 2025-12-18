@@ -1,0 +1,92 @@
+*{box-sizing:border-box} /* Controla el ancho/alto de cada elemento */
+html,body{
+  height:100%; /* Altura de toda la pantalla */
+  margin:0; /* Sin márgenes por defecto */
+  font-family:'Poppins',sans-serif; /* Fuente definida */
+  color:#FFFFFF; /* Color del texto */
+}
+
+
+/* Contenido  */
+body {
+  background-image: url("img/background.gif");
+  background-size: cover;       /* la imagen ocupa toda la pantalla */
+  background-position: center;  /* centrada */
+  background-repeat: no-repeat; /* no se repite */
+  background-attachment: fixed; /* se queda fija al hacer scroll */
+  margin: 0;                    /* quita bordes */
+}
+
+
+.layout{
+  min-height:100vh; /* Altura mínima de toda la ventana */
+  display:flex;
+  flex-direction:column;
+}
+
+
+.top, .foot{
+  display:flex; /* El contenido queda centrado horizontal y verticalmente */
+  align-items:center;
+  justify-content:center;
+  padding:.6rem 1rem;
+  text-align:center;
+}
+
+/* Texto */
+.top h1{
+
+  font-size: 1.5rem;
+  margin: 0;
+  font-weight: 400;
+
+/* Sombras para el texto */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+
+/* Escena */
+.stage{
+  display:flex;
+  align-items:center; /* Centrado vertical */
+  justify-content:center; /* Centrado horizontal */
+  flex:1; /* Ocupa el espacio disponible */
+  padding: 1rem;
+}
+
+
+#p5-holder{
+  width:min(92vw, 760px); 
+  height:min(92vw, 760px);
+  background:rgba(255,255,255,.06);
+  border-radius:18px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden; 
+}
+
+
+/* Canvas expandido a pantalla completa */
+canvas.canvas-expandido {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+}
+
+
+/* Ocultar todo lo que se desborde del área visible del body cuando el canvas está expandido */
+body.canvas-expandido {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* El canvas se escala automáticamente con p5.js al cambiar el tamaño */

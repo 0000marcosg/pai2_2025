@@ -1,0 +1,254 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Text:wght@200..700&display=swap'); /* Stack font*/
+
+h1 {
+    font-family: "Stack Sans Text", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-size: 100px ;
+    align-self: flex-end;
+    color: white;
+  }
+
+  body{
+    overflow: hidden;
+  }
+
+.colorFondo {
+    background-color: black;
+    transition: background-color 1s;
+}
+.fondo2 {
+    background-color: pink;
+    transition: background-color 2s;
+}
+
+#flex-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    justify-content: center;
+ 
+}
+
+/*id gato*/
+
+#uno {
+    width: 300px;
+    height: 300px;
+    align-self: center;
+    position: absolute;
+}
+
+/*id cursor*/
+
+#dos {
+    width: 65.203px;
+    height: 130px;
+    align-self: flex-end;
+    margin-block-start: 67px;
+    margin-block-end: 67px;
+    border: 100px;
+}
+
+.fotogatobase {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatotranqui.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+}
+
+.cambiofoto1 {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatotranquilo.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.cambiofoto2 {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatoescapa.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.flechaizq {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatoizq.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.flechader {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatoder.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.flechaarriba {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatoarriba.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.flechaabajo {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatoabajo.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.fotogatosalto {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatogirando.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation-duration: 0.5s;
+    animation-name: gatosalto;
+    animation-iteration-count: infinite;
+}
+
+@keyframes gatosalto {
+  from   {
+    transform: rotate(0deg);
+}
+
+  to {
+    transform: rotate(360deg);
+  }   
+}
+
+.fotogatodisco {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatodisco.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.DISCO {
+    background-image: url('img_gatohiss/boladisco.gif');
+    animation-name: locura;
+    animation-iteration-count: infinite;
+    animation-duration: 1s;
+    background-position: center;
+}
+
+/*animación fondo disco*/
+
+@keyframes locura {
+    0% {background-color: yellow;}
+    25% {background-color: orange;}
+    50% {background-color: red;}
+    75% {background-color: blue;}
+    100% {background-color: green;}
+}
+
+.fondosalto {
+    background-color: orange;
+    transition: background-color 1s;
+}
+
+
+.fondo3 {
+    background-color: red;
+    transition: background-color 0.5s;
+}
+
+.fotogatozzz {
+    width: 100%;
+    height: 100%;
+    background-image: url('img_gatohiss/gatodurmiendo.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.zzz {
+    background-color: darkblue;
+}
+
+.magia {
+    animation: desaparicion 1s forwards;
+}
+
+@keyframes desaparicion {
+    0%{
+        opacity: 1;
+    }
+
+    50%{
+        opacity: 0;
+    }
+
+    100%{
+        opacity: 1;
+    }
+}
+
+.gifcursor{
+    background-image: url('img_gatohiss/cursortitilando.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.gatogrande {
+  animation-name: gatoshift;
+  animation-duration: 1s;
+  animation-iteration-count: infinite;
+}
+
+@keyframes gatoshift {
+0% { transform: scale(1); }
+50% { transform: scale(2.5); }
+100% { transform: scale(1); }
+}
+
+/*RESPONSIVE PARA CELULAR*/
+
+@media screen and (max-width: 768px) {
+  .flex-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #uno {
+    width: 200px;
+    height: 200px;
+  }
+
+  h1 {
+    font-size: 50px;
+  }
+
+    #dos {
+    width: 30.0625px;
+    height: 65px;
+    align-self: flex-end;
+    margin-block-start: 33.5px;
+    margin-block-end: 33.5px;
+    border: 100px;
+    }
+}
